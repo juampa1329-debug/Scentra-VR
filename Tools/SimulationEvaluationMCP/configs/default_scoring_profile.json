@@ -1,0 +1,21 @@
+{
+  "profileId": "default_industrial_vr",
+  "weights": {
+    "safety": 0.4,
+    "procedure": 0.3,
+    "precision": 0.2,
+    "time": 0.1
+  },
+  "time": {
+    "targetSeconds": 600,
+    "maximumSeconds": 900
+  },
+  "penalties": {
+    "hint": 2,
+    "minorError": 2,
+    "majorError": 8,
+    "criticalError": 20,
+    "safetyViolation": 12
+  },
+  "minimumPassingScore": 75
+}

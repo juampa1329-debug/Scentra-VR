@@ -1,0 +1,12 @@
+{
+  "id": "a4c3def5-98d0-4cd4-8791-cb986dea9ef2",
+  "ok": true,
+  "message": "Executed model_solar_inverter_from_reference.",
+  "outputPath": "XR_SolarInverter_Blender",
+  "metrics": {
+    "meshCount": 25,
+    "triangleCount": 1180,
+    "materialSlots": 25
+  },
+  "errorCode": ""
+}

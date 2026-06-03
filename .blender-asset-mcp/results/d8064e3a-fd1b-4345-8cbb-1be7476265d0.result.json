@@ -1,0 +1,12 @@
+{
+  "id": "d8064e3a-fd1b-4345-8cbb-1be7476265d0",
+  "ok": true,
+  "message": "Executed model_solar_panel_from_reference.",
+  "outputPath": "XR_SolarPanel_Blender",
+  "metrics": {
+    "meshCount": 105,
+    "triangleCount": 2954,
+    "materialSlots": 104
+  },
+  "errorCode": ""
+}

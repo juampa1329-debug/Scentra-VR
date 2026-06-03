@@ -1,0 +1,81 @@
+[
+  {
+    "tool": "model_industrial_cable_from_reference",
+    "arguments": {
+      "assetName": "XR_DC_Cable_Negative_Blender",
+      "polarity": "negative",
+      "componentKind": "cable_with_connectors",
+      "length": 0.9,
+      "radius": 0.012,
+      "connectorRadius": 0.034,
+      "connectorLength": 0.11,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.001,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "smart_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 3,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_DC_Cable_Negative_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_DC_Cable_Negative_Blender",
+      "colliderType": "capsule",
+      "outputName": "XR_DC_Cable_Negative_Blender_Collider",
+      "triangleBudget": 96
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 5000,
+      "maxMaterials": 4,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "assetName": "XR_DC_Cable_Negative_Blender",
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

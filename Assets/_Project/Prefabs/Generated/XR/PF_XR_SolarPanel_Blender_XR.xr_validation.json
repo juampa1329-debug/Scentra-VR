@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_solarpanel_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanel_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanel_Blender_XR.prefab",
+    "Category": 2,
+    "QuestReady": true,
+    "RendererCount": 109,
+    "MaterialCount": 7,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 2978,
+    "GeneratedAtUtc": "2026-05-18T14:39:12.0391369Z"
+}

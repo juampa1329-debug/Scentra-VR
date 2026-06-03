@@ -1,0 +1,12 @@
+{
+  "assetName": "XR_Tool_Drill_Blender",
+  "outputs": [
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_Tool_Drill_Blender.fbx",
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_Tool_Drill_Blender_preview.glb"
+  ],
+  "metrics": {
+    "meshCount": 11,
+    "triangleCount": 204,
+    "materialSlots": 10
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "404eaa12-abc1-4718-91fa-b3ef6d968df3",
+  "ok": true,
+  "message": "Executed model_industrial_tool_from_reference.",
+  "outputPath": "XR_Tool_Drill_Blender",
+  "metrics": {
+    "meshCount": 10,
+    "triangleCount": 192,
+    "materialSlots": 10
+  },
+  "errorCode": ""
+}

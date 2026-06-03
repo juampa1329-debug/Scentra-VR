@@ -1,0 +1,9 @@
+{
+  "provider": "meshy",
+  "imagePath": "Assets/_Project/Art/References/SolarPanel_Reference.png",
+  "assetName": "XR_SolarPanel_AI",
+  "outputDirectory": "Assets/_Project/Art/Models/Generated/AI",
+  "blenderRecipePath": "Tools/BlenderAssetMCP/examples/solar_panel_ai_to_blender_pipeline.json",
+  "pipelineLogPath": ".ai-asset-generation-mcp/logs/solar_panel_ai_to_blender_pipeline.json",
+  "queueBlenderCommands": false
+}

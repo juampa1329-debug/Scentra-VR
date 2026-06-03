@@ -1,0 +1,135 @@
+[
+  {
+    "tool": "model_solar_inverter_from_reference",
+    "arguments": {
+      "referenceImagePath": "Assets/_Project/Art/References/SolarInverter_Reference.png",
+      "assetName": "XR_SolarInverter_Blender",
+      "width": 0.72,
+      "height": 0.95,
+      "depth": 0.18,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.001,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 6,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_SolarInverter_Blender",
+      "mode": "bottom_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_SolarInverter_Blender",
+      "colliderType": "box",
+      "outputName": "XR_SolarInverter_Blender_Collider",
+      "triangleBudget": 64
+    }
+  },
+  {
+    "tool": "generate_snap_points",
+    "arguments": {
+      "targetObject": "XR_SolarInverter_Blender",
+      "points": [
+        {
+          "name": "pv_positive_socket",
+          "position": {
+            "x": -0.2304,
+            "y": -0.1224,
+            "z": -0.02375
+          }
+        },
+        {
+          "name": "pv_negative_socket",
+          "position": {
+            "x": -0.1584,
+            "y": -0.1224,
+            "z": -0.02375
+          }
+        },
+        {
+          "name": "battery_positive_socket",
+          "position": {
+            "x": -0.0576,
+            "y": -0.1224,
+            "z": -0.02375
+          }
+        },
+        {
+          "name": "battery_negative_socket",
+          "position": {
+            "x": 0.0144,
+            "y": -0.1224,
+            "z": -0.02375
+          }
+        },
+        {
+          "name": "ac_output_socket",
+          "position": {
+            "x": 0.144,
+            "y": -0.1224,
+            "z": -0.02375
+          }
+        },
+        {
+          "name": "wall_mount_top",
+          "position": {
+            "x": 0,
+            "y": 0.0306,
+            "z": 0.9785
+          }
+        }
+      ]
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 9000,
+      "maxMaterials": 6,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "assetName": "XR_SolarInverter_Blender",
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

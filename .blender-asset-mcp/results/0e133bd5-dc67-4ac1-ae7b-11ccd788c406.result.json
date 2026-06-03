@@ -1,0 +1,12 @@
+{
+  "id": "0e133bd5-dc67-4ac1-ae7b-11ccd788c406",
+  "ok": true,
+  "message": "Executed optimize_mesh.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 91,
+    "triangleCount": 2786,
+    "materialSlots": 90
+  },
+  "errorCode": ""
+}

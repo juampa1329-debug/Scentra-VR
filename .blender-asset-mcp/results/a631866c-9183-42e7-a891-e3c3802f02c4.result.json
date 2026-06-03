@@ -1,0 +1,14 @@
+{
+  "id": "a631866c-9183-42e7-a891-e3c3802f02c4",
+  "ok": true,
+  "message": "Executed validate_asset.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 10,
+    "triangleCount": 2336,
+    "materialSlots": 9,
+    "issues": [],
+    "valid": true
+  },
+  "errorCode": ""
+}

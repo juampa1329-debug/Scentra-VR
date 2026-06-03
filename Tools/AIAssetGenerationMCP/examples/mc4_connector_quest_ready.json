@@ -1,0 +1,16 @@
+{
+  "provider": "tripo",
+  "assetName": "MC4_Connector_Male",
+  "assetType": "dc_connector",
+  "style": "industrial",
+  "prompt": "Male MC4 solar DC connector, realistic industrial training prop, black plastic body, metal contact detail, hard-surface model",
+  "outputDirectory": "Assets/_Project/Art/Models/Generated/AI",
+  "blenderRecipePath": "Tools/BlenderAssetMCP/examples/mc4_ai_quest_ready_pipeline.json",
+  "questBudget": {
+    "maxTriangles": 5000,
+    "maxMaterials": 2,
+    "textureResolution": "1024",
+    "requireCollider": true,
+    "requireLods": true
+  }
+}

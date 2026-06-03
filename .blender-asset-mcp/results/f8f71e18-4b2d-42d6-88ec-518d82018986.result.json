@@ -1,0 +1,12 @@
+{
+  "id": "f8f71e18-4b2d-42d6-88ec-518d82018986",
+  "ok": true,
+  "message": "Executed model_industrial_tool_from_reference.",
+  "outputPath": "XR_Tool_Screwdriver_Blender",
+  "metrics": {
+    "meshCount": 8,
+    "triangleCount": 376,
+    "materialSlots": 8
+  },
+  "errorCode": ""
+}

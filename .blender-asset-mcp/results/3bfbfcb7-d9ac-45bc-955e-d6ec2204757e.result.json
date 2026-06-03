@@ -1,0 +1,16 @@
+{
+  "id": "3bfbfcb7-d9ac-45bc-955e-d6ec2204757e",
+  "ok": true,
+  "message": "Executed validate_asset.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 95,
+    "triangleCount": 2810,
+    "materialSlots": 93,
+    "issues": [
+      "XR_SolarPanel_Blender_Collider scale is not applied."
+    ],
+    "valid": false
+  },
+  "errorCode": ""
+}

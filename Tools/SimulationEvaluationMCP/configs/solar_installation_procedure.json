@@ -1,0 +1,58 @@
+{
+  "procedureId": "solar_installation_basic",
+  "name": "Solar Installation Basic Procedure",
+  "steps": [
+    {
+      "stepId": "ppe_inspection",
+      "order": 1,
+      "requiredEvents": ["ppe_checked"],
+      "forbiddenBeforeComplete": ["system_activated"],
+      "safetyCritical": true
+    },
+    {
+      "stepId": "structure_verification",
+      "order": 2,
+      "requiredEvents": ["structure_verified"],
+      "dependsOn": ["ppe_inspection"]
+    },
+    {
+      "stepId": "mount_installation",
+      "order": 3,
+      "requiredEvents": ["mount_installed"],
+      "dependsOn": ["structure_verification"]
+    },
+    {
+      "stepId": "panel_placement",
+      "order": 4,
+      "requiredEvents": ["panel_placed"],
+      "dependsOn": ["mount_installation"]
+    },
+    {
+      "stepId": "dc_wiring",
+      "order": 5,
+      "requiredEvents": ["dc_connected"],
+      "dependsOn": ["panel_placement"],
+      "safetyCritical": true
+    },
+    {
+      "stepId": "inverter_connection",
+      "order": 6,
+      "requiredEvents": ["inverter_connected"],
+      "dependsOn": ["dc_wiring"]
+    },
+    {
+      "stepId": "polarity_verification",
+      "order": 7,
+      "requiredEvents": ["polarity_verified"],
+      "dependsOn": ["inverter_connection"],
+      "safetyCritical": true
+    },
+    {
+      "stepId": "system_activation",
+      "order": 8,
+      "requiredEvents": ["system_activated"],
+      "dependsOn": ["polarity_verification"],
+      "safetyCritical": true
+    }
+  ]
+}

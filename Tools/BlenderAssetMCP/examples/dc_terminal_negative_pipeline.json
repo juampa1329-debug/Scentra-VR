@@ -1,0 +1,63 @@
+[
+  {
+    "tool": "model_industrial_cable_from_reference",
+    "arguments": {
+      "assetName": "XR_DC_Terminal_Negative_Blender",
+      "polarity": "negative",
+      "componentKind": "terminal_socket",
+      "connectorRadius": 0.04,
+      "connectorLength": 0.13,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_DC_Terminal_Negative_Blender",
+      "colliderType": "box",
+      "outputName": "XR_DC_Terminal_Negative_Blender_Collider",
+      "triangleBudget": 64
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 3000,
+      "maxMaterials": 4,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "assetName": "XR_DC_Terminal_Negative_Blender",
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "id": "fe08c80f-02a4-4d21-887e-764149830ed3",
+  "ok": true,
+  "message": "Executed reduce_materials.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 92,
+    "triangleCount": 2798,
+    "materialSlots": 91
+  },
+  "errorCode": ""
+}

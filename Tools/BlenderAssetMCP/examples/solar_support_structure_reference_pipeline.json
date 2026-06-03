@@ -1,0 +1,129 @@
+[
+  {
+    "tool": "model_solar_support_structure_from_reference",
+    "arguments": {
+      "referenceImagePath": "Assets/_Project/Art/References/SolarPanel_Reference.png",
+      "assetName": "XR_SolarPanelSupport_Blender",
+      "compatiblePanelAssetId": "xr_solarpanel_blender",
+      "panelWidth": 1.05,
+      "panelHeight": 1.65,
+      "railDepth": 0.055,
+      "tiltDegrees": 12,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.001,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 4,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_SolarPanelSupport_Blender",
+      "mode": "bottom_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_SolarPanelSupport_Blender",
+      "colliderType": "box",
+      "outputName": "XR_SolarPanelSupport_Blender_Collider",
+      "triangleBudget": 64
+    }
+  },
+  {
+    "tool": "generate_snap_points",
+    "arguments": {
+      "targetObject": "XR_SolarPanelSupport_Blender",
+      "points": [
+        {
+          "name": "panel_top_rail_socket",
+          "position": {
+            "x": 0,
+            "y": 0.04,
+            "z": 1.188
+          }
+        },
+        {
+          "name": "panel_bottom_rail_socket",
+          "position": {
+            "x": 0,
+            "y": 0.04,
+            "z": 0.462
+          }
+        },
+        {
+          "name": "support_left_foot",
+          "position": {
+            "x": -0.68,
+            "y": 0.58,
+            "z": 0.04
+          }
+        },
+        {
+          "name": "support_right_foot",
+          "position": {
+            "x": 0.68,
+            "y": 0.58,
+            "z": 0.04
+          }
+        },
+        {
+          "name": "support_center_alignment",
+          "position": {
+            "x": 0,
+            "y": 0.12,
+            "z": 0.825
+          }
+        }
+      ]
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 8000,
+      "maxMaterials": 4,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "assetName": "XR_SolarPanelSupport_Blender",
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

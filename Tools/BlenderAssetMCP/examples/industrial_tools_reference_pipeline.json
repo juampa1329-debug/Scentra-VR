@@ -1,0 +1,306 @@
+[
+  {
+    "tool": "model_industrial_tool_from_reference",
+    "arguments": {
+      "assetName": "XR_Tool_Drill_Blender",
+      "toolKind": "drill",
+      "scale": 1,
+      "includeGripAnchors": true,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.0008,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 8,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_Tool_Drill_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_Tool_Drill_Blender",
+      "colliderType": "box",
+      "outputName": "COL_XR_Tool_Drill_Blender",
+      "triangleBudget": 120
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 5000,
+      "maxMaterials": 12,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "assetName": "XR_Tool_Drill_Blender",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  },
+  {
+    "tool": "model_industrial_tool_from_reference",
+    "arguments": {
+      "assetName": "XR_Tool_Wrench_Blender",
+      "toolKind": "wrench",
+      "scale": 1,
+      "includeGripAnchors": true,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.0008,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 8,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_Tool_Wrench_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_Tool_Wrench_Blender",
+      "colliderType": "box",
+      "outputName": "COL_XR_Tool_Wrench_Blender",
+      "triangleBudget": 120
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 5000,
+      "maxMaterials": 12,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "assetName": "XR_Tool_Wrench_Blender",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  },
+  {
+    "tool": "model_industrial_tool_from_reference",
+    "arguments": {
+      "assetName": "XR_Tool_Screwdriver_Blender",
+      "toolKind": "screwdriver",
+      "scale": 1,
+      "includeGripAnchors": true,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.0008,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 8,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_Tool_Screwdriver_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_Tool_Screwdriver_Blender",
+      "colliderType": "capsule",
+      "outputName": "COL_XR_Tool_Screwdriver_Blender",
+      "triangleBudget": 120
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 5000,
+      "maxMaterials": 12,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "assetName": "XR_Tool_Screwdriver_Blender",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  },
+  {
+    "tool": "model_industrial_tool_from_reference",
+    "arguments": {
+      "assetName": "XR_Tool_Multimeter_Blender",
+      "toolKind": "multimeter",
+      "scale": 1,
+      "includeGripAnchors": true,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.0008,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 8,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_Tool_Multimeter_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_Tool_Multimeter_Blender",
+      "colliderType": "box",
+      "outputName": "COL_XR_Tool_Multimeter_Blender",
+      "triangleBudget": 120
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 7000,
+      "maxMaterials": 12,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "assetName": "XR_Tool_Multimeter_Blender",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

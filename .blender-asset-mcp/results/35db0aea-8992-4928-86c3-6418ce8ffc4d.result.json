@@ -1,0 +1,12 @@
+{
+  "id": "35db0aea-8992-4928-86c3-6418ce8ffc4d",
+  "ok": true,
+  "message": "Executed apply_transforms.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 10,
+    "triangleCount": 2336,
+    "materialSlots": 9
+  },
+  "errorCode": ""
+}

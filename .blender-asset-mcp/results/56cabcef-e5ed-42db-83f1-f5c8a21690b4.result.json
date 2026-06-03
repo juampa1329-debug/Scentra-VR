@@ -1,0 +1,8 @@
+{
+  "id": "56cabcef-e5ed-42db-83f1-f5c8a21690b4",
+  "ok": false,
+  "message": "Object not found: XR_SolarPanel_Blender",
+  "outputPath": "",
+  "metrics": {},
+  "errorCode": "blender_bridge_error"
+}

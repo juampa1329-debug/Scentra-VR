@@ -1,0 +1,46 @@
+{
+  "id": "4e9876f9-67f2-437e-8535-c8fbde2d2a53",
+  "protocolVersion": "ai-asset-generation-mcp.v1",
+  "createdAt": "2026-05-18T02:05:34.745Z",
+  "assetName": "XR_SolarPanel_AI",
+  "assetType": "solar_panel",
+  "provider": "meshy",
+  "providerJobId": "meshy-dry-run-1779069934744",
+  "status": "generation_job_created",
+  "source": {
+    "mode": "image",
+    "imagePath": "Assets/_Project/Art/References/SolarPanel_Reference.png",
+    "prompt": "Generate a realistic photovoltaic solar panel training asset for an industrial VR simulator. The model must include a thin aluminum frame, dark photovoltaic cell grid, rear mounting frame, junction box, and short DC cable leads. Hard-surface clean topology, flat rectangular proportions, no environment, no people, no text labels, no decorative base. Designed for Meta Quest 3 VR training: simple silhouette, optimized materials, clean pivots, collider-ready geometry."
+  },
+  "assetPath": "Assets/_Project/Art/Models/Generated/AI/XR_SolarPanel_AI.glb",
+  "questBudget": {
+    "maxTriangles": 10000,
+    "maxMaterials": 3,
+    "textureResolution": "1024",
+    "requireCollider": true,
+    "requireLods": true
+  },
+  "validation": {
+    "valid": true,
+    "issues": [],
+    "recommendations": [
+      "Generate an explicit collider mesh or Unity primitive collider for XR interactions.",
+      "Create LOD0/LOD1/LOD2 variants for Quest performance."
+    ]
+  },
+  "blenderRecipePath": "Tools/BlenderAssetMCP/examples/solar_panel_ai_to_blender_pipeline.json",
+  "raw": {
+    "dryRun": true,
+    "reason": "meshy API key is not configured.",
+    "request": {
+      "provider": "meshy",
+      "assetName": "XR_SolarPanel_AI",
+      "assetType": "solar_panel",
+      "prompt": "Generate a realistic photovoltaic solar panel training asset for an industrial VR simulator. The model must include a thin aluminum frame, dark photovoltaic cell grid, rear mounting frame, junction box, and short DC cable leads. Hard-surface clean topology, flat rectangular proportions, no environment, no people, no text labels, no decorative base. Designed for Meta Quest 3 VR training: simple silhouette, optimized materials, clean pivots, collider-ready geometry.",
+      "imagePath": "Assets/_Project/Art/References/SolarPanel_Reference.png",
+      "outputFormat": "glb",
+      "style": "hard_surface",
+      "waitForCompletion": false
+    }
+  }
+}

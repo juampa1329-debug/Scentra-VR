@@ -1,0 +1,12 @@
+{
+  "assetName": "XR_ModularSolarRoof_Blender",
+  "outputs": [
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_ModularSolarRoof_Blender.fbx",
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_ModularSolarRoof_Blender_preview.glb"
+  ],
+  "metrics": {
+    "meshCount": 27,
+    "triangleCount": 324,
+    "materialSlots": 26
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "9e6cbe9e-3b69-4646-bcf1-d7fc610263e0",
+  "ok": true,
+  "message": "Executed generate_uvs.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 7,
+    "triangleCount": 220,
+    "materialSlots": 7
+  },
+  "errorCode": ""
+}

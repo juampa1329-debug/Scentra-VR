@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_modularsolarroof_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_ModularSolarRoof_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.prefab",
+    "Category": 6,
+    "QuestReady": true,
+    "RendererCount": 27,
+    "MaterialCount": 6,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 324,
+    "GeneratedAtUtc": "2026-05-18T14:39:11.8262107Z"
+}

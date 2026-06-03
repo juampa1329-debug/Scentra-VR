@@ -1,0 +1,93 @@
+[
+  {
+    "tool": "import_glb",
+    "arguments": {
+      "sourcePath": "Assets/_Project/Art/Models/Generated/AI/XR_SolarPanel_AI.glb",
+      "collectionName": "XR_SolarPanel_AI",
+      "applyTransforms": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "mergeByDistance": true,
+      "mergeDistance": 0.001,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "decimate_mesh",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "ratio": 0.65,
+      "maxTriangles": 10000
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "maxMaterials": 3,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "mode": "bottom_center"
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "colliderType": "convex_hull",
+      "outputName": "XR_SolarPanel_AI_Collider",
+      "triangleBudget": 600
+    }
+  },
+  {
+    "tool": "create_lods",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "levels": [
+        0.6,
+        0.3,
+        0.15
+      ],
+      "namePrefix": "XR_SolarPanel_AI_LOD"
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "targetObject": "XR_SolarPanel_AI",
+      "maxTriangles": 10000,
+      "maxMaterials": 3,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "assetName": "XR_SolarPanel_AI",
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

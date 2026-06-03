@@ -1,0 +1,12 @@
+{
+  "id": "1bc240a9-d2f9-4ea3-8e1c-57afcb13becc",
+  "ok": true,
+  "message": "Executed generate_snap_points.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 106,
+    "triangleCount": 2956,
+    "materialSlots": 105
+  },
+  "errorCode": ""
+}

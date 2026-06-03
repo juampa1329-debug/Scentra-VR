@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_tool_multimeter_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Multimeter_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab",
+    "Category": 1,
+    "QuestReady": true,
+    "RendererCount": 14,
+    "MaterialCount": 8,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 2112,
+    "GeneratedAtUtc": "2026-05-18T14:39:12.3294415Z"
+}

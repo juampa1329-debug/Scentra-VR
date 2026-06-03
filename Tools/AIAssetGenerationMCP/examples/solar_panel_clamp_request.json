@@ -1,0 +1,17 @@
+{
+  "provider": "meshy",
+  "imageUrl": "https://example.com/reference/solar-panel-clamp.jpg",
+  "assetName": "PV_RailClamp_A",
+  "assetType": "mount",
+  "style": "hard_surface",
+  "prompt": "Roof solar rail clamp for installation training, clean industrial hard-surface geometry",
+  "outputFormat": "glb",
+  "questBudget": {
+    "maxTriangles": 8000,
+    "maxMaterials": 2,
+    "textureResolution": "1024",
+    "requireCollider": true,
+    "requireLods": true
+  },
+  "waitForCompletion": false
+}

@@ -1,0 +1,12 @@
+{
+  "id": "8e37dc76-5258-40c5-a715-42add561331c",
+  "ok": true,
+  "message": "Executed model_solar_support_structure_from_reference.",
+  "outputPath": "XR_SolarPanelSupport_Blender",
+  "metrics": {
+    "meshCount": 27,
+    "triangleCount": 644,
+    "materialSlots": 27
+  },
+  "errorCode": ""
+}

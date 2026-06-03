@@ -1,0 +1,27 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-Juampa doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 33616)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa" at "2026-05-17T20:29:13.6064748Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 33616, path: "C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.2+bdef8f5
+  Session Id:              1fe918d782cc4cab8d16f520d8bc2b0b
+  Correlation Id:          cd25e8a8fb1b56f816b01b2c6538616a
+  External correlation Id: 7058194281162921710
+  Machine Id:              JVS2zDeSGQthZRH2Py71moXOPOQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Juampa" (connect: 0.57s, validation: 0.11s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa-notifications" at "2026-05-17T20:29:13.8414746Z"
+[Licensing::Module] Connected to LicensingClient (PId: 33616, launch time: 0.00, total connection time: 0.80s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Successfully updated license, isAync: False, time: 0.02
+Built from '6000.1/staging' branch; Version is '6000.1.9f1 (ed7b183fd33d) revision 15563544'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'es' Physical Memory: 32508 MB
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Module] Error: 'com.unity.editor.headless' was not found.
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+Date: 2026-05-17T20:29:13Z
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+No valid Unity Editor license found. Please activate your license.
+Exiting without the bug reporter. Application will terminate with return code 1

@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48a715b46c3dc5f479fd2715397f9153, type: 3}
+  m_Name: GeneratedXrAssetRegistry
+  m_EditorClassIdentifier: 
+  assets:
+  - AssetId: xr_solarpanel_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanel_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanel_Blender_XR.prefab
+    Category: 2
+    QuestReady: 1
+    RendererCount: 109
+    MaterialCount: 7
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 2978
+    GeneratedAtUtc: 2026-05-18T14:39:12.0391369Z
+  - AssetId: xr_solarpanelsupport_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanelSupport_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.prefab
+    Category: 6
+    QuestReady: 1
+    RendererCount: 28
+    MaterialCount: 4
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 656
+    GeneratedAtUtc: 2026-05-18T14:39:12.1414503Z
+  - AssetId: xr_dc_cable_negative_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Negative_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Negative_Blender_XR.prefab
+    Category: 3
+    QuestReady: 1
+    RendererCount: 10
+    MaterialCount: 4
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 2336
+    GeneratedAtUtc: 2026-05-18T14:39:11.4371622Z
+  - AssetId: xr_dc_cable_positive_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Positive_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.prefab
+    Category: 3
+    QuestReady: 1
+    RendererCount: 10
+    MaterialCount: 4
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 2336
+    GeneratedAtUtc: 2026-05-18T14:39:11.5395695Z
+  - AssetId: xr_dc_terminal_negative_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Negative_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.prefab
+    Category: 4
+    QuestReady: 1
+    RendererCount: 4
+    MaterialCount: 3
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 128
+    GeneratedAtUtc: 2026-05-18T14:39:11.6313340Z
+  - AssetId: xr_dc_terminal_positive_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Positive_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.prefab
+    Category: 4
+    QuestReady: 1
+    RendererCount: 4
+    MaterialCount: 3
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 128
+    GeneratedAtUtc: 2026-05-18T14:39:11.7265447Z
+  - AssetId: xr_solarinverter_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_SolarInverter_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.prefab
+    Category: 4
+    QuestReady: 1
+    RendererCount: 26
+    MaterialCount: 8
+    ColliderCount: 5
+    RigidbodyCount: 1
+    TriangleCount: 1192
+    GeneratedAtUtc: 2026-05-18T14:39:11.9289682Z
+  - AssetId: xr_tool_drill_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Drill_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Drill_Blender_XR.prefab
+    Category: 1
+    QuestReady: 1
+    RendererCount: 11
+    MaterialCount: 5
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 204
+    GeneratedAtUtc: 2026-05-18T14:39:12.2335673Z
+  - AssetId: xr_tool_multimeter_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Multimeter_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab
+    Category: 1
+    QuestReady: 1
+    RendererCount: 14
+    MaterialCount: 8
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 2112
+    GeneratedAtUtc: 2026-05-18T14:39:12.3294415Z
+  - AssetId: xr_tool_screwdriver_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Screwdriver_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab
+    Category: 1
+    QuestReady: 1
+    RendererCount: 9
+    MaterialCount: 5
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 600
+    GeneratedAtUtc: 2026-05-18T14:39:12.4262629Z
+  - AssetId: xr_tool_wrench_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Wrench_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab
+    Category: 1
+    QuestReady: 1
+    RendererCount: 8
+    MaterialCount: 3
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 232
+    GeneratedAtUtc: 2026-05-18T14:39:12.5226831Z
+  - AssetId: xr_modularsolarroof_blender
+    ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_ModularSolarRoof_Blender.fbx
+    PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.prefab
+    Category: 6
+    QuestReady: 1
+    RendererCount: 27
+    MaterialCount: 6
+    ColliderCount: 1
+    RigidbodyCount: 1
+    TriangleCount: 324
+    GeneratedAtUtc: 2026-05-18T14:39:11.8262107Z

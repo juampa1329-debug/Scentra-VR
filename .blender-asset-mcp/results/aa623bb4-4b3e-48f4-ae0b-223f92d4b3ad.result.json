@@ -1,0 +1,8 @@
+{
+  "id": "aa623bb4-4b3e-48f4-ae0b-223f92d4b3ad",
+  "ok": false,
+  "message": "Mesh object not found: XR_SolarPanel_Blender",
+  "outputPath": "",
+  "metrics": {},
+  "errorCode": "blender_bridge_error"
+}

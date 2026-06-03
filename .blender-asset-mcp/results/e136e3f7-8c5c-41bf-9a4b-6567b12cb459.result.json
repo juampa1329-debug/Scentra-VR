@@ -1,0 +1,12 @@
+{
+  "id": "e136e3f7-8c5c-41bf-9a4b-6567b12cb459",
+  "ok": true,
+  "message": "Executed generate_collider.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 26,
+    "triangleCount": 1192,
+    "materialSlots": 25
+  },
+  "errorCode": ""
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "tool": "model_modular_solar_roof_from_reference",
+    "arguments": {
+      "assetName": "XR_ModularSolarRoof_Blender",
+      "moduleColumns": 3,
+      "moduleRows": 2,
+      "moduleWidth": 1.25,
+      "moduleDepth": 1.1,
+      "roofThickness": 0.08,
+      "tiltDegrees": 18,
+      "panelSlots": 4,
+      "clearScene": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "mergeByDistance": true,
+      "mergeDistance": 0.0008,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "generate_uvs",
+    "arguments": {
+      "method": "cube_project",
+      "islandMargin": 0.02
+    }
+  },
+  {
+    "tool": "reduce_materials",
+    "arguments": {
+      "maxMaterials": 8,
+      "mergeSameNamedMaterials": true
+    }
+  },
+  {
+    "tool": "fix_pivots",
+    "arguments": {
+      "targetObject": "XR_ModularSolarRoof_Blender",
+      "mode": "bounds_center"
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "XR_ModularSolarRoof_Blender",
+      "colliderType": "box",
+      "outputName": "COL_XR_ModularSolarRoof_Blender_Bounds",
+      "triangleBudget": 120
+    }
+  },
+  {
+    "tool": "apply_transforms",
+    "arguments": {
+      "location": false,
+      "rotation": true,
+      "scale": true
+    }
+  },
+  {
+    "tool": "validate_asset",
+    "arguments": {
+      "maxTriangles": 8000,
+      "maxMaterials": 12,
+      "requireAppliedScale": true,
+      "requireCollider": true
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated/Optimized",
+      "assetName": "XR_ModularSolarRoof_Blender",
+      "exportFbx": true,
+      "exportGlbPreview": true,
+      "writeManifest": true
+    }
+  }
+]

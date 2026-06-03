@@ -1,0 +1,17 @@
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Scentra.PanelesVR.Procedure
+{
+    [CreateAssetMenu(menuName = "Scentra/Procedure/Procedure Step")]
+    public sealed class ProcedureStepDefinition : ScriptableObject
+    {
+        public string StepId;
+        public string DisplayName;
+        public int OrderIndex;
+        public bool SafetyCritical;
+        public List<string> RequiredEventTypes = new();
+        public List<string> ForbiddenEventTypes = new();
+        public List<string> RequiredPreviousStepIds = new();
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "assetName": "XR_Tool_Screwdriver_Blender",
+  "outputs": [
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_Tool_Screwdriver_Blender.fbx",
+    "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized\\XR_Tool_Screwdriver_Blender_preview.glb"
+  ],
+  "metrics": {
+    "meshCount": 9,
+    "triangleCount": 600,
+    "materialSlots": 8
+  }
+}

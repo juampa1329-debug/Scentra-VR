@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e4ffb58a379c614284799229887aa17, type: 3}
+  m_Name: MOD_IndustrialMaintenance
+  m_EditorClassIdentifier: 
+  ModuleId: industrial_maintenance
+  DisplayName: Industrial Maintenance
+  Domain: 1
+  RequiredCapabilities: 00000000010000000200000003000000040000000500000009000000
+  Procedures: []
+  AssetRegistry: {fileID: 0}
+  Scenarios:
+  - {fileID: 11400000, guid: 47e019f3254306543afad2d878deebe3, type: 2}

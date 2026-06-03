@@ -1,0 +1,47 @@
+[
+  {
+    "tool": "import_fbx",
+    "arguments": {
+      "sourcePath": "Assets/_Project/Art/Models/Raw/panel.fbx",
+      "collectionName": "PV_Panel_Source",
+      "scale": 1,
+      "applyTransforms": true
+    }
+  },
+  {
+    "tool": "optimize_mesh",
+    "arguments": {
+      "targetObject": "PV_Panel",
+      "mergeByDistance": true,
+      "mergeDistance": 0.001,
+      "recalculateNormals": true,
+      "removeLooseGeometry": true
+    }
+  },
+  {
+    "tool": "decimate_mesh",
+    "arguments": {
+      "targetObject": "PV_Panel",
+      "ratio": 0.5,
+      "maxTriangles": 8000
+    }
+  },
+  {
+    "tool": "generate_collider",
+    "arguments": {
+      "targetObject": "PV_Panel",
+      "colliderType": "box",
+      "outputName": "COL_PV_Panel"
+    }
+  },
+  {
+    "tool": "export_unity_ready",
+    "arguments": {
+      "outputDirectory": "Assets/_Project/Art/Models/Generated",
+      "assetName": "PV_Panel_QuestReady",
+      "exportFbx": true,
+      "exportGlbPreview": false,
+      "writeManifest": true
+    }
+  }
+]

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e253d6b8ee408443bd580dd7ac87be1, type: 3}
+  m_Name: SCN_SolarInstallationVR
+  m_EditorClassIdentifier: 
+  ScenarioId: solar_installation_vr_full
+  DisplayName: Solar Installation VR
+  Domain: 0
+  ScenePath: Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity
+  RecommendedDurationMinutes: 30
+  CertificationEligible: 1

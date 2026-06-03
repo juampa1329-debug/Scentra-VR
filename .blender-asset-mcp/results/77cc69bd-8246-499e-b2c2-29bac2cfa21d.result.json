@@ -1,0 +1,12 @@
+{
+  "id": "77cc69bd-8246-499e-b2c2-29bac2cfa21d",
+  "ok": true,
+  "message": "Executed fix_pivots.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 27,
+    "triangleCount": 644,
+    "materialSlots": 27
+  },
+  "errorCode": ""
+}

@@ -1,0 +1,686 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.0/respin/6000.0.51f1-a206c6c19c75' branch; Version is '6000.0.51f1 (01c3ff5872c5) revision 115711'; Using compiler version '193933523'; Build Type 'Release'
+[Licensing::IpcConnector] Channel LicenseClient-Juampa doesn't exist
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'es' Physical Memory: 32508 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-05-18T14:18:01Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 30352)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Scentra VR
+-executeMethod
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager.ProcessAllGeneratedModels
+-logFile
+C:\Scentra VR\unity-generate-roof-xr.log
+Successfully changed project path to: C:\Scentra VR
+C:/Scentra VR
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [12088]  Target information:
+
+Player connection [12088]  * "[IP] 192.168.0.4 [Port] 55504 [Flags] 2 [Guid] 396678031 [EditorId] 396678031 [Version] 1048832 [Id] WindowsEditor(7,JUAMPA-ASUS-ROG-STRIX) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [12088] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12088] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa" at "2026-05-18T14:18:02.103093Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30352, path: "C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Package Manager] Connected to IPC stream "Upm-29604" after 0.2 seconds.
+Library Redirect Path: Library/
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.0+aa6cfba
+  Session Id:              46873067f5dd41838eeea77cfc109e29
+  Correlation Id:          f693e7217d0b30c24a8447e0a36d4b4a
+  External correlation Id: 6555772762784109201
+  Machine Id:              JVS2zDeSGQthZRH2Py71moXOPOQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Juampa" (connect: 0.16s, validation: 0.10s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa-notifications" at "2026-05-18T14:18:02.2276448Z"
+[Licensing::Module] Connected to LicensingClient (PId: 30352, launch time: 0.00, total connection time: 0.28s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674107982531-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.31s
+[Licensing::Module] Licensing is initialized (took 0.01s).
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 53 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.14.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.inputsystem@7fe8299111a7)
+    com.unity.xr.interaction.toolkit@3.0.8 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.interaction.toolkit@7e188ec401ea)
+    com.unity.xr.management@4.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.management@20be87dea580)
+    com.unity.xr.openxr@1.14.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf)
+    com.unity.xr.core-utils@2.5.2 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.core-utils@5b282bc7378d)
+    com.unity.xr.legacyinputhelpers@2.1.12 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.legacyinputhelpers@b7579e86f3b4)
+    com.unity.mathematics@1.3.2 (location: C:\Scentra VR\Library\PackageCache\com.unity.mathematics@8017b507cc74)
+    com.unity.searcher@4.9.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.searcher@1e17ce91558d)
+    com.unity.burst@1.8.21 (location: C:\Scentra VR\Library\PackageCache\com.unity.burst@59eb6f11d242)
+    com.unity.collections@2.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.collections@56bff8827a7e)
+    com.unity.nuget.mono-cecil@1.11.4 (location: C:\Scentra VR\Library\PackageCache\com.unity.nuget.mono-cecil@d6f9955a5d5f)
+    com.unity.test-framework.performance@3.1.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.test-framework.performance@92d1d09a72ed)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.0.4 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.universal@a55da47cc43f)
+    com.unity.modules.ai@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.hierarchycore)
+    com.unity.ugui@2.0.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.ugui@a0f5d16b3c82)
+    com.unity.render-pipelines.core@17.0.4 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.core@2be5e7224a10)
+    com.unity.shadergraph@17.0.4 (location: C:\Scentra VR\Library\PackageCache\com.unity.shadergraph@052d95cfe62a)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.universal-config@dd206bf35d04)
+    com.unity.rendering.light-transport@1.0.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.rendering.light-transport@9bd588f963c0)
+    com.unity.test-framework@1.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.test-framework@dfdbd02f5918)
+    com.unity.ext.nunit@2.0.5 (location: C:\Scentra VR\Library\PackageCache\com.unity.ext.nunit@031a54704bff)
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Subsystems] Looking for new subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Scentra VR/Assets
+[Subsystems] Discovering subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.57 seconds
+Artifact Garbage Collection - Removed 1 unused hashed content filesRefreshing native plugins compatible for Editor in 5.33 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.51f1 (01c3ff5872c5)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Scentra VR/Assets
+[Subsystems] Discovering subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0xa780)
+    Vendor:   Intel
+    VRAM:     16254 MB
+    Driver:   31.0.101.3302
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56604
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Trying to register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll (that doesn't exist). Retrying without overrides.
+Platform support module is not available: C:/Program Files/Unity/Hub/Editor/6000.0.51f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.003919 seconds.
+- Loaded All Assemblies, in  0.251 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.196 seconds
+Domain Reload Profiling: 445ms
+	BeginReloadAssembly (85ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (95ms)
+		LoadAssemblies (83ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (93ms)
+			TypeCache.Refresh (92ms)
+				TypeCache.ScanAssembly (82ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (196ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (176ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (36ms)
+			ProcessInitializeOnLoadAttributes (89ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Starting: C:\Program Files\Unity\Hub\Editor\6000.0.51f1\Editor\Data\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Scentra VR
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s191ms
+[628/806    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.17 seconds), 1 items updated, 806 evaluated
+AssetDatabase: script compilation time: 0.532422s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.503 seconds
+Refreshing native plugins compatible for Editor in 4.35 ms, found 6 plugins.
+Native extension for WindowsStandalone target not found
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.838 seconds
+Domain Reload Profiling: 2338ms
+	BeginReloadAssembly (219ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (126ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (233ms)
+		LoadAssemblies (200ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (97ms)
+			TypeCache.Refresh (68ms)
+				TypeCache.ScanAssembly (61ms)
+			BuildScriptInfoCaches (20ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1839ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1742ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (1544ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Asset Pipeline Refresh (id=1ff9c6aae1e47154dae4fb7785fecf91): Total: 3.247 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2099 ms
+		Asset DB Callback time: managed=77 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=503 ms, compile time=534 ms, other=31 ms
+		Project Asset Count: scripts=1165, non-scripts=1700
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 1.402ms
+	ApplyChangesToAssetFolders: 0.278ms
+	Scan: 78.197ms
+	OnSourceAssetsModified: 0.001ms
+	CategorizeAssetsWithTransientArtifact: 20.521ms
+	ProcessAssetsWithTransientArtifactChanges: 40.493ms
+	CategorizeAssets: 29.271ms
+	ImportOutOfDateAssets: 1853.093ms (1317.653ms without children)
+		CompileScripts: 534.438ms
+		ReloadNativeAssets: 0.017ms
+		UnloadImportedAssets: 0.246ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.321ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.418ms
+	PostProcessAllAssets: 77.382ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.001ms
+	UnloadStreamsBegin: 0.259ms
+	PersistCurrentRevisions: 0.079ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 3.295ms
+	Untracked: 1146.064ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.610ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Instalacion de Paneles VR
+Unloading 198 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4492 unused Assets / (15.4 MB). Loaded Objects now: 5117.
+Memory consumption went from 205.5 MB to 190.2 MB.
+Total: 7.479200 ms (FindLiveObjects: 0.248900 ms CreateObjectMapping: 0.131700 ms MarkObjects: 3.717300 ms  DeleteObjects: 3.380700 ms)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Negative_Blender.fbx using Guid(b2c2336700cbb1341a3137e4930eca53) (FBXImporter) -> (artifact id: 'be44444ed77275a89fe8597b001643cb') in 0.027679 seconds
+Refreshing native plugins compatible for Editor in 4.32 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b94ce2f76231df141a13b51094104029): Total: 0.182 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Negative_Blender_XR.prefab using Guid(1e4be4705be68b647b69c008ce689027) (PrefabImporter) -> (artifact id: '2ff743129321d2adf8c8411ecf97f805') in 0.0057853 seconds
+Refreshing native plugins compatible for Editor in 4.64 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2800305fccdef194c9b937662cf08bb2): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Negative_Blender_XR.xr_validation.json using Guid(c22d563b84a7b3c43999446d4e377ad7) (TextScriptImporter) -> (artifact id: '6b88bccaa43ed2fa05c1c3991bd76108') in 0.0016247 seconds
+Refreshing native plugins compatible for Editor in 4.02 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9c43db76f8e62224caa3493fe732e03a): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: 'b592424f5c801524f1299d3cc910a4d5') in 0.0016374 seconds
+Refreshing native plugins compatible for Editor in 4.43 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d88dfe941a287bc48832b9f0f444cd95): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=9f63330925f7a144aa7f4f86ada40234): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Negative_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Positive_Blender.fbx using Guid(8c868a36a191bcb47996363badd86b5a) (FBXImporter) -> (artifact id: 'de7e85621cb91b5ba634dfaa8603fd14') in 0.0163069 seconds
+Refreshing native plugins compatible for Editor in 4.27 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=7fe8a6213880dba41845f58dad14ad68): Total: 0.032 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.prefab using Guid(c90e46db0ffee5749b1432bf825645f9) (PrefabImporter) -> (artifact id: 'be6bd98b7857229d3e1fc974197a1554') in 0.0031542 seconds
+Refreshing native plugins compatible for Editor in 4.16 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=283d156bffdfd9c4ebf957de294d0682): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.xr_validation.json using Guid(69296798401fc1f49891f79be401c59c) (TextScriptImporter) -> (artifact id: 'b33f49c312e1fe26d72579bf5e5496c6') in 0.0016108 seconds
+Refreshing native plugins compatible for Editor in 4.05 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=307b70d36001aa34e8cc4196977af325): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '6cd43f724599c6b4960fea0f2aec41c4') in 0.0013199 seconds
+Refreshing native plugins compatible for Editor in 4.45 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=27a663109ee838844b3c02f2752988f9): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7ee0ee78f0db2234a833581cb91872fd): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Negative_Blender.fbx using Guid(b9fb75cd71f45704cbb8a0107b28acf9) (FBXImporter) -> (artifact id: '7678c0c0aa378ba88aa391331a1253f6') in 0.0131921 seconds
+Refreshing native plugins compatible for Editor in 4.30 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b94904c6a7e39cd4b8027eacda0ab791): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.prefab using Guid(347721ffd12c0fd4385e0e59ec262d86) (PrefabImporter) -> (artifact id: 'a1a1f0f7000129e49d295be69c6f8972') in 0.0035769 seconds
+Refreshing native plugins compatible for Editor in 4.34 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=f61d40d642f24764bb8abba34a2339ad): Total: 0.032 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.xr_validation.json using Guid(8e5f0f8567c1c1847977f13d89dded59) (TextScriptImporter) -> (artifact id: 'd6d662d6773872bef9689e252ea2ed3c') in 0.0013689 seconds
+Refreshing native plugins compatible for Editor in 4.09 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=eb9869e5cf0a37c479fef4319dcc3f41): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: 'caf2fca5c5f450c4cb4bbf7351d517a8') in 0.0014778 seconds
+Refreshing native plugins compatible for Editor in 4.28 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=d52bab16f6fb13b44b6d1a297b07a796): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=3a1e87b92ad6af940b141babe0dfd782): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Positive_Blender.fbx using Guid(dd2798d819ef0164b8214be7929951de) (FBXImporter) -> (artifact id: '88ed3ce8a7b41129d8a1d411ff92d81f') in 0.0133371 seconds
+Refreshing native plugins compatible for Editor in 4.57 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fae5a7e09105b984ca0ac55b649b2246): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.prefab using Guid(c77b5a8470cbda843b8b395b168c0626) (PrefabImporter) -> (artifact id: '95fe6f276a026f3c0f9226d7e7d33e9b') in 0.0030557 seconds
+Refreshing native plugins compatible for Editor in 4.46 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=16a8337f991beab4e998f4ca21aea652): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.xr_validation.json using Guid(977a6912b8de8f546ae354cbed11137b) (TextScriptImporter) -> (artifact id: 'fe7cca23c169d2c5854037f4064a9ac5') in 0.0014168 seconds
+Refreshing native plugins compatible for Editor in 4.09 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=05ca0c0dd18571845b3562829d7d607e): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: 'cca88cdf5ab09ec382796e6f8107d251') in 0.0013187 seconds
+Refreshing native plugins compatible for Editor in 4.48 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=9d7f7583d30554941bd669434c5fc95b): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d9dcbb39e637a4842913fbfb3fd684e0): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_ModularSolarRoof_Blender.fbx using Guid(a20a94e94508cb7409579e5ac4148f0f) (FBXImporter) -> (artifact id: '6f0aff23eaadc1a156d66d5ebfe6d723') in 0.0201473 seconds
+Refreshing native plugins compatible for Editor in 5.14 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1f1a44c7c6c97da41bce81bdc35555a8): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.prefab using Guid(9f781cb8b54dd2e4296e6edd0a9c687d) (PrefabImporter) -> (artifact id: 'b7e5c79f87d7a9f71a5b1c6f5929e984') in 0.0090477 seconds
+Refreshing native plugins compatible for Editor in 4.06 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=e9133f3b96a3af145bd0a9f6f41b2281): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.xr_validation.json using Guid(d8e18b6ecb3d50145b19809ceea6867a) (TextScriptImporter) -> (artifact id: '68a6efb5af4e13f7121d7ed1a62836c2') in 0.0065486 seconds
+Refreshing native plugins compatible for Editor in 5.16 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c1455454d6e97264b8fb253c172d5b2a): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '6dd3129b715d41107898397ac9f4c36a') in 0.0016074 seconds
+Refreshing native plugins compatible for Editor in 4.31 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=dbf3843ad58262b4b8a6d503c15532b3): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=be87e0bfe90b46845a9ea1599b1cc365): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_SolarInverter_Blender.fbx using Guid(7ca02e58d6aa14b42af004eba1e0b751) (FBXImporter) -> (artifact id: '06a5eff9cd5ca5140768eef5aefeac7e') in 0.0202418 seconds
+Refreshing native plugins compatible for Editor in 4.21 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8eb28a598111ffd48b966777569dc3aa): Total: 0.036 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.prefab using Guid(32d2bb9e8169dff4981de4d8f6ef0f97) (PrefabImporter) -> (artifact id: '91dc653ba63a8c47c6c586002aa7a639') in 0.0045408 seconds
+Refreshing native plugins compatible for Editor in 4.06 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=562be7e98898e0f4baea98ad4b930350): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.xr_validation.json using Guid(278850f1f921b68488a2b082359d45dc) (TextScriptImporter) -> (artifact id: 'b23cc18d66b318828b7ae39eda7d2766') in 0.0015226 seconds
+Refreshing native plugins compatible for Editor in 4.39 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ab611d1f22552354299e9c82936d2cfa): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '16a6cf98cf68dbc05f801ebac7b59316') in 0.0013539 seconds
+Refreshing native plugins compatible for Editor in 4.12 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=0527e3966381e1a4e97884f98d3ac404): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=a0a28e1a05c8c694abfcf5f73e4ffe83): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanel_Blender.fbx using Guid(d189cad1874d0094db009380c11d48c4) (FBXImporter) -> (artifact id: '2e1edf0cf5b44020362074a50005868f') in 0.0400627 seconds
+Refreshing native plugins compatible for Editor in 5.21 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2838404a085575940857d99198ad8ced): Total: 0.060 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanel_Blender_XR.prefab using Guid(ccdc94a4724f9f048b3aba46295f39b6) (PrefabImporter) -> (artifact id: '4baf3982c7b13f7ecfb0de8d596f47ab') in 0.0064774 seconds
+Refreshing native plugins compatible for Editor in 4.23 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=2a8d60d328e981045a4b93d221c6eae9): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanel_Blender_XR.xr_validation.json using Guid(fe2973a6018006941b1a1758b3915910) (TextScriptImporter) -> (artifact id: 'bda2a5e6f1d194f078c25746b8971f49') in 0.0014958 seconds
+Refreshing native plugins compatible for Editor in 4.06 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ef042bd4fa393644d97f836da61db4b0): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: 'e994dff61400188f979bd69ad8dc7a0a') in 0.0012855 seconds
+Refreshing native plugins compatible for Editor in 4.36 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=39d4023b2795583488329686298e56c3): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0f558a5ddc1f25449a258e9bbebdcbc7): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanel_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanelSupport_Blender.fbx using Guid(57b9b38e4acc80a4d8ca82bb38e1b549) (FBXImporter) -> (artifact id: '2754dd15faf3a7cc6c24c2c34893bb83') in 0.0192566 seconds
+Refreshing native plugins compatible for Editor in 4.01 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=68aec3e1a347b1b48b0b2478a891a6d8): Total: 0.035 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.prefab using Guid(6621958f23f9474448d82ef7f78308cd) (PrefabImporter) -> (artifact id: 'd738a4af57fc3ca5a241fcd489e59efe') in 0.0042533 seconds
+Refreshing native plugins compatible for Editor in 4.28 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1cc2e88199a4be94fbf8d9bc9aa976f4): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.xr_validation.json using Guid(5227976950b544c41b172e8bc24de6b2) (TextScriptImporter) -> (artifact id: 'fd0281d18d50e5dc3559577542e03030') in 0.0016558 seconds
+Refreshing native plugins compatible for Editor in 4.05 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ddf72e4925dbf2b4b9d93335f38d0c3d): Total: 0.023 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '688bf8d1b723f89581685de9f49c5624') in 0.0011933 seconds
+Refreshing native plugins compatible for Editor in 4.18 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=24afbf6fc0dc3ef46a8a9cdf694e54f9): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=036aadfd427e15e4985357fc15161fd7): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Drill_Blender.fbx using Guid(36509a80d9442f7448f2aaa18d09e051) (FBXImporter) -> (artifact id: '55c0e1bd2c06fbf637718329b3cfecd9') in 0.0140043 seconds
+Refreshing native plugins compatible for Editor in 4.25 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=edaf58019926c7d4ba3034246f24523e): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Drill_Blender_XR.prefab using Guid(f5bfaaf0570e2924c94656f8989cc338) (PrefabImporter) -> (artifact id: '47d68ac2d382082f037eaa8d79923fdc') in 0.0031913 seconds
+Refreshing native plugins compatible for Editor in 4.22 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c6b31e9ac7ed22d43bc3731c2d022f1c): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Drill_Blender_XR.xr_validation.json using Guid(b7c1906bf7a0fa04aa9ef2858d48aa46) (TextScriptImporter) -> (artifact id: '22035366e76bcd3f4cd55d34f414d006') in 0.0016116 seconds
+Refreshing native plugins compatible for Editor in 4.26 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=edc1a1eda7e157c4a9def0993a20c25a): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '68a626767e5c0f2a2845034dbe39aa11') in 0.0012503 seconds
+Refreshing native plugins compatible for Editor in 4.29 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=b9b73fc40328763469d5875ef790fccb): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2ebf36ef06340394ab838bf928a2ae61): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Drill_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Multimeter_Blender.fbx using Guid(5635159125aa6744db4d94c5a45a457a) (FBXImporter) -> (artifact id: '5cb1c8f0825264c9c6e6272e71498629') in 0.0170175 seconds
+Refreshing native plugins compatible for Editor in 5.06 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ef57d7b8de835574481d17ff27e25540): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab using Guid(f71731b5ab427e343aa662f42bf98d64) (PrefabImporter) -> (artifact id: 'f853549b24d055c36eca87c2e3ea75b5') in 0.0033517 seconds
+Refreshing native plugins compatible for Editor in 4.01 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=76b4f7b12bafdf04b9d84bc9bb8c622a): Total: 0.032 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.xr_validation.json using Guid(f6e181ace9dec5a408dd626218a62bfc) (TextScriptImporter) -> (artifact id: 'f94d0583ed95f8e82c4eed17285f8346') in 0.0015763 seconds
+Refreshing native plugins compatible for Editor in 4.81 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8327b28c9be5e1241976eeae583b88a3): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '5eaae050089c6c14c90614d4a3b4e0b2') in 0.00142 seconds
+Refreshing native plugins compatible for Editor in 4.21 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=41deb0bfa57834142974b0bcd4dc6c18): Total: 0.022 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b550e6c1b3dbcab4fb180b4c97dae1fa): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Screwdriver_Blender.fbx using Guid(8407078f69cc28d409365f0ca6a55b49) (FBXImporter) -> (artifact id: '5c899ef59025171092a6114d3e7afa5a') in 0.0143359 seconds
+Refreshing native plugins compatible for Editor in 4.74 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bbdeb3b4a06da714d8764e876644bb4d): Total: 0.030 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab using Guid(723c9e439274c294e89857b906836200) (PrefabImporter) -> (artifact id: 'e7bf6499121a5836048d2255c34b84b8') in 0.0032824 seconds
+Refreshing native plugins compatible for Editor in 4.21 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=271b0a4184112e8478c171b266b849c6): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.xr_validation.json using Guid(38770018da5680d4b8b3873cf5aba480) (TextScriptImporter) -> (artifact id: '91775f350b365978d4a056c1cbbfb799') in 0.0014888 seconds
+Refreshing native plugins compatible for Editor in 4.00 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=35b9202e1aa65264aacc71eb0e407504): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '5d1a06eade7d0eaf8407bd5041bbf363') in 0.0011789 seconds
+Refreshing native plugins compatible for Editor in 4.09 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=6390ae17e90233e4faaee426da60e04c): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=423dee0fdd57b274abde6951e40c5a62): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Start importing Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Wrench_Blender.fbx using Guid(d8f119182953ef143ab3ffd4ffd11495) (FBXImporter) -> (artifact id: 'ea19f26c28c982cb8f89a29ba816f402') in 0.0137259 seconds
+Refreshing native plugins compatible for Editor in 4.20 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=3d184f81f8d8c9a4880f91b7fbed3631): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab using Guid(95f4def69180c1349a6c34e75289abbe) (PrefabImporter) -> (artifact id: 'a972517a53d75611000262ad6cdb8ec6') in 0.003244 seconds
+Refreshing native plugins compatible for Editor in 4.06 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=1a1a6707d121e494a94e5bbc54aa1103): Total: 0.031 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.xr_validation.json using Guid(ef49c5bda50e11e47bce6e2d39e9fd7b) (TextScriptImporter) -> (artifact id: '951963510d99ebf170788919ea6ab288') in 0.0014829 seconds
+Refreshing native plugins compatible for Editor in 4.17 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c306e64d3a64d14488ed9e57b4a6e44e): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/AssetPipeline/GeneratedXrAssetRegistry.asset using Guid(f0b6185903d906447bd01a202bd4bbfb) (NativeFormatImporter) -> (artifact id: '3485e9d6e346b1f4b58e66b3a33e6036') in 0.0013094 seconds
+Refreshing native plugins compatible for Editor in 4.03 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fa751febed6fbbe48bc4209265a4b8cb): Total: 0.021 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4702e13901cb86244817e73c4b938133): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Generated Quest-ready XR prefab: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.AssetPipeline.XRPrefabGenerator:GeneratePrefabForModel (string) (at Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs:50)
+Scentra.PanelesVR.EditorTools.AssetPipeline.AssetImportManager:ProcessAllGeneratedModels () (at Assets/_Project/Scripts/Editor/AssetPipeline/AssetImportManager.cs:56)
+
+(Filename: Assets/_Project/Scripts/Editor/AssetPipeline/XRPrefabGenerator.cs Line: 50)
+
+Batchmode quit successfully invoked - shutting down!
+[Physics::Module] Cleanup current backned.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Juampa-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Juampa channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

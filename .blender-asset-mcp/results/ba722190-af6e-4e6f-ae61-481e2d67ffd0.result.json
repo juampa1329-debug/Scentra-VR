@@ -1,0 +1,16 @@
+{
+  "id": "ba722190-af6e-4e6f-ae61-481e2d67ffd0",
+  "ok": true,
+  "message": "Executed validate_asset.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 92,
+    "triangleCount": 2798,
+    "materialSlots": 91,
+    "issues": [
+      "No collider object found."
+    ],
+    "valid": false
+  },
+  "errorCode": ""
+}

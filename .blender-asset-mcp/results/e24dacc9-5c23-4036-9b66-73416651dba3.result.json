@@ -1,0 +1,12 @@
+{
+  "id": "e24dacc9-5c23-4036-9b66-73416651dba3",
+  "ok": true,
+  "message": "Executed model_industrial_cable_from_reference.",
+  "outputPath": "XR_DC_Cable_Negative_Blender",
+  "metrics": {
+    "meshCount": 9,
+    "triangleCount": 2112,
+    "materialSlots": 9
+  },
+  "errorCode": ""
+}

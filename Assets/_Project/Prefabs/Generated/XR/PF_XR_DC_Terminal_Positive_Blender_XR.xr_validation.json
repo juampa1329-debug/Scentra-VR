@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_dc_terminal_positive_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Positive_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.prefab",
+    "Category": 4,
+    "QuestReady": true,
+    "RendererCount": 4,
+    "MaterialCount": 3,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 128,
+    "GeneratedAtUtc": "2026-05-18T14:39:11.7265447Z"
+}

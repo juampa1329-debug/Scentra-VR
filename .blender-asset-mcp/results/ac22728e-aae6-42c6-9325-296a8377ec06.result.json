@@ -1,0 +1,12 @@
+{
+  "id": "ac22728e-aae6-42c6-9325-296a8377ec06",
+  "ok": true,
+  "message": "Executed create_lods.",
+  "outputPath": "",
+  "metrics": {
+    "meshCount": 95,
+    "triangleCount": 2810,
+    "materialSlots": 93
+  },
+  "errorCode": ""
+}

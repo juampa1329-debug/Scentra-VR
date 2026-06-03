@@ -1,0 +1,12 @@
+{
+  "id": "dab906ff-bc82-4476-a617-e8d420d01126",
+  "ok": true,
+  "message": "Executed model_industrial_tool_from_reference.",
+  "outputPath": "XR_Tool_Wrench_Blender",
+  "metrics": {
+    "meshCount": 7,
+    "triangleCount": 220,
+    "materialSlots": 7
+  },
+  "errorCode": ""
+}

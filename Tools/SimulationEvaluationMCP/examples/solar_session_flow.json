@@ -1,0 +1,48 @@
+[
+  {
+    "tool": "register_event",
+    "arguments": {
+      "sessionId": "solar_session_001",
+      "simulatorId": "instalacion_paneles_vr",
+      "scenarioId": "basic_installation",
+      "learnerId": "student_001",
+      "event": "ppe_checked",
+      "stepId": "ppe_inspection",
+      "correct": true,
+      "time": 12.2
+    }
+  },
+  {
+    "tool": "register_event",
+    "arguments": {
+      "sessionId": "solar_session_001",
+      "simulatorId": "instalacion_paneles_vr",
+      "scenarioId": "basic_installation",
+      "event": "dc_connected",
+      "stepId": "dc_wiring",
+      "correct": false,
+      "error": "reverse_polarity",
+      "time": 124.5
+    }
+  },
+  {
+    "tool": "detect_safety_violation",
+    "arguments": {
+      "sessionId": "solar_session_001"
+    }
+  },
+  {
+    "tool": "generate_feedback",
+    "arguments": {
+      "sessionId": "solar_session_001",
+      "errorCode": "reverse_polarity"
+    }
+  },
+  {
+    "tool": "finalize_evaluation",
+    "arguments": {
+      "sessionId": "solar_session_001",
+      "reportPath": ".simulation-evaluation-mcp/reports/solar_session_001_final.json"
+    }
+  }
+]

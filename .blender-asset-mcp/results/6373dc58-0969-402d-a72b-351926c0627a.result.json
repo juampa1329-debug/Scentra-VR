@@ -1,0 +1,12 @@
+{
+  "id": "6373dc58-0969-402d-a72b-351926c0627a",
+  "ok": true,
+  "message": "Executed export_unity_ready.",
+  "outputPath": "C:\\Scentra VR\\Assets\\_Project\\Art\\Models\\Generated\\Optimized",
+  "metrics": {
+    "meshCount": 96,
+    "triangleCount": 2819,
+    "materialSlots": 94
+  },
+  "errorCode": ""
+}

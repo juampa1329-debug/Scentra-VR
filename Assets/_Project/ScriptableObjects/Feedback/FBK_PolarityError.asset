@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e5eb6920b21ffc4e95189b9339d82bc, type: 3}
+  m_Name: FBK_PolarityError
+  m_EditorClassIdentifier: 
+  RuleId: FBK_PolarityError
+  EventType: polarity_error
+  ErrorCode: 
+  Type: 4
+  LearnerMessage: Polaridad incorrecta.
+  InstructorMessage: Explica positivo con positivo y negativo con negativo.
+  SafetyCritical: 0
+  AudioClip: {fileID: 0}
+  IndicatorColor: {r: 1, g: 0.28, b: 0.08, a: 1}
+  DurationSeconds: 4

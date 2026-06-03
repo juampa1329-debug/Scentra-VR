@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_dc_cable_positive_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Positive_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.prefab",
+    "Category": 3,
+    "QuestReady": true,
+    "RendererCount": 10,
+    "MaterialCount": 4,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 2336,
+    "GeneratedAtUtc": "2026-05-18T14:39:11.5395695Z"
+}

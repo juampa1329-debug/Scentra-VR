@@ -1,0 +1,12 @@
+{
+  "id": "9a35786d-6c7c-4130-a5e7-12cdc4001cd3",
+  "ok": true,
+  "message": "Executed model_industrial_cable_from_reference.",
+  "outputPath": "XR_DC_Terminal_Positive_Blender",
+  "metrics": {
+    "meshCount": 3,
+    "triangleCount": 116,
+    "materialSlots": 3
+  },
+  "errorCode": ""
+}

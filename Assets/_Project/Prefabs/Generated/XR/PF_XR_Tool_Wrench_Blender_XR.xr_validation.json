@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_tool_wrench_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Wrench_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab",
+    "Category": 1,
+    "QuestReady": true,
+    "RendererCount": 8,
+    "MaterialCount": 3,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 232,
+    "GeneratedAtUtc": "2026-05-18T14:39:12.5226831Z"
+}

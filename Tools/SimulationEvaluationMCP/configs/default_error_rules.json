@@ -1,0 +1,53 @@
+{
+  "rulesetId": "default_solar_error_rules",
+  "proceduralErrors": [
+    {
+      "event": "system_activated",
+      "requiresCompletedStep": "polarity_verification",
+      "errorCode": "dangerous_energized_connection",
+      "severity": "critical"
+    },
+    {
+      "event": "dc_connected",
+      "requiresCompletedStep": "panel_placement",
+      "errorCode": "incorrect_installation_order",
+      "severity": "major"
+    }
+  ],
+  "safetyViolations": [
+    {
+      "event": "tool_dropped",
+      "errorCode": "dropped_tool",
+      "severity": "minor"
+    },
+    {
+      "event": "dc_connected",
+      "whenError": "reverse_polarity",
+      "errorCode": "reverse_polarity",
+      "severity": "critical"
+    },
+    {
+      "event": "system_activated",
+      "whenCorrect": false,
+      "errorCode": "unsafe_activation",
+      "severity": "critical"
+    }
+  ],
+  "feedback": [
+    {
+      "errorCode": "reverse_polarity",
+      "message": "Polarity is reversed. Verify positive and negative DC leads before energizing the circuit.",
+      "tone": "corrective"
+    },
+    {
+      "errorCode": "incorrect_installation_order",
+      "message": "This action belongs to a later procedure step. Complete the required previous step first.",
+      "tone": "procedural"
+    },
+    {
+      "errorCode": "dangerous_energized_connection",
+      "message": "System activation is blocked until polarity verification is complete.",
+      "tone": "safety"
+    }
+  ]
+}

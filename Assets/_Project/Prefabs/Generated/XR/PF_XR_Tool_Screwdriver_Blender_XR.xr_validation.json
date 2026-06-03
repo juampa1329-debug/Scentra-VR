@@ -1,0 +1,13 @@
+{
+    "AssetId": "xr_tool_screwdriver_blender",
+    "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Screwdriver_Blender.fbx",
+    "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab",
+    "Category": 1,
+    "QuestReady": true,
+    "RendererCount": 9,
+    "MaterialCount": 5,
+    "ColliderCount": 1,
+    "RigidbodyCount": 1,
+    "TriangleCount": 600,
+    "GeneratedAtUtc": "2026-05-18T14:39:12.4262629Z"
+}

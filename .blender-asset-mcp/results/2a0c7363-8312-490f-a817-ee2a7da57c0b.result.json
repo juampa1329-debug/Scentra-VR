@@ -1,0 +1,12 @@
+{
+  "id": "2a0c7363-8312-490f-a817-ee2a7da57c0b",
+  "ok": true,
+  "message": "Executed model_industrial_tool_from_reference.",
+  "outputPath": "XR_Tool_Multimeter_Blender",
+  "metrics": {
+    "meshCount": 13,
+    "triangleCount": 2100,
+    "materialSlots": 13
+  },
+  "errorCode": ""
+}
