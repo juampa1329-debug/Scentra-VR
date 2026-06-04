@@ -199,7 +199,7 @@ GameObject:
   - component: {fileID: 4742258659445839584}
   - component: {fileID: 4044131602517134235}
   - component: {fileID: 3935934173172187747}
-  - component: {fileID: 6725064635463272260}
+  - component: {fileID: 1474578601095965092}
   m_Layer: 8
   m_Name: PF_XR_Tool_Multimeter_Blender_XR
   m_TagString: Untagged
@@ -266,10 +266,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7765436949423498718}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -434,7 +434,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mass: 1
   useContinuousCollision: 0
---- !u!114 &6725064635463272260
+--- !u!114 &1474578601095965092
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

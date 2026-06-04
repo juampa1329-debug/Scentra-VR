@@ -3,11 +3,11 @@
     "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Negative_Blender.fbx",
     "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.prefab",
     "Category": 4,
-    "QuestReady": true,
+    "QuestReady": false,
     "RendererCount": 4,
     "MaterialCount": 3,
     "ColliderCount": 1,
     "RigidbodyCount": 1,
     "TriangleCount": 128,
-    "GeneratedAtUtc": "2026-05-18T14:39:11.6313340Z"
+    "GeneratedAtUtc": "2026-06-04T15:09:05.6183149Z"
 }

@@ -9,5 +9,6 @@ EditorBuildSettings:
     path: Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity
     guid: 2fd985cffd7f4c2a8fb33c03c85ee128
   m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: b32bbfeb12ee42348baec23b4deef85c, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 3a30d640d066e914681030992225e212, type: 2}
   m_UseUCBPForAssetBundles: 0

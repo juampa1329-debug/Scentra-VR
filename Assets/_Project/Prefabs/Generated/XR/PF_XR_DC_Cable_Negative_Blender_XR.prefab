@@ -109,7 +109,7 @@ GameObject:
   - component: {fileID: 7935275811792633417}
   - component: {fileID: 1815038723125650749}
   - component: {fileID: 1048617413250297366}
-  - component: {fileID: 8829869824482208285}
+  - component: {fileID: 6890647518961356008}
   m_Layer: 8
   m_Name: PF_XR_DC_Cable_Negative_Blender_XR
   m_TagString: Untagged
@@ -177,10 +177,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7384125810969245694}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -344,7 +344,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   mass: 1
-  useContinuousCollision: 0
+  useContinuousCollision: 1
 --- !u!114 &1815038723125650749
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -377,7 +377,7 @@ MonoBehaviour:
   polarity: 0
   cableFamily: dc
   energized: 0
---- !u!114 &8829869824482208285
+--- !u!114 &6890647518961356008
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

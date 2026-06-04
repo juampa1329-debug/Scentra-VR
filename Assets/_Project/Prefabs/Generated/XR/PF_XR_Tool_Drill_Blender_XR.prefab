@@ -188,7 +188,7 @@ GameObject:
   - component: {fileID: 3466552509328903294}
   - component: {fileID: 8170974287684556564}
   - component: {fileID: 4856581834777265500}
-  - component: {fileID: 4810893472086395246}
+  - component: {fileID: 1829602258380932883}
   m_Layer: 8
   m_Name: PF_XR_Tool_Drill_Blender_XR
   m_TagString: Untagged
@@ -255,10 +255,10 @@ Rigidbody:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4662049032169234768}
-  serializedVersion: 4
+  serializedVersion: 5
   m_Mass: 1
-  m_Drag: 0
-  m_AngularDrag: 0.05
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -423,7 +423,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mass: 1
   useContinuousCollision: 0
---- !u!114 &4810893472086395246
+--- !u!114 &1829602258380932883
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

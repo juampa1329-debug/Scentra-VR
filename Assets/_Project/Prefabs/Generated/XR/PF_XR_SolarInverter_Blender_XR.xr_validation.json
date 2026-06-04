@@ -3,11 +3,11 @@
     "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_SolarInverter_Blender.fbx",
     "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.prefab",
     "Category": 4,
-    "QuestReady": true,
+    "QuestReady": false,
     "RendererCount": 26,
     "MaterialCount": 8,
     "ColliderCount": 5,
     "RigidbodyCount": 1,
     "TriangleCount": 1192,
-    "GeneratedAtUtc": "2026-05-18T14:39:11.9289682Z"
+    "GeneratedAtUtc": "2026-06-04T15:09:05.0759706Z"
 }

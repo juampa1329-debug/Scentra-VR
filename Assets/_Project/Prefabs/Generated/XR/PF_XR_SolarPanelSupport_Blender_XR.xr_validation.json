@@ -3,11 +3,11 @@
     "ModelPath": "Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanelSupport_Blender.fbx",
     "PrefabPath": "Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.prefab",
     "Category": 6,
-    "QuestReady": true,
+    "QuestReady": false,
     "RendererCount": 28,
     "MaterialCount": 4,
     "ColliderCount": 1,
     "RigidbodyCount": 1,
     "TriangleCount": 656,
-    "GeneratedAtUtc": "2026-05-18T14:39:12.1414503Z"
+    "GeneratedAtUtc": "2026-06-04T15:09:05.4120065Z"
 }
