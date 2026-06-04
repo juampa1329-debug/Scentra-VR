@@ -328,7 +328,7 @@ GameObject:
   - component: {fileID: 6957293719701851540}
   - component: {fileID: 2016657323416630344}
   - component: {fileID: 3015712480444502023}
-  - component: {fileID: 1288058599423095510}
+  - component: {fileID: 3709566196467744980}
   m_Layer: 8
   m_Name: PF_XR_SolarInverter_Blender_XR
   m_TagString: Untagged
@@ -420,7 +420,7 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
---- !u!114 &1288058599423095510
+--- !u!114 &3709566196467744980
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -429,11 +429,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1724234190801175488}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2b0da17c9cea8f24695f2d6ae803feb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   manifest:
-    AssetId: xr_solarinverter_blender
+    AssetId: xr_solarinverter
     Category: 4
     TriangleBudget: 8000
     MaterialBudget: 4

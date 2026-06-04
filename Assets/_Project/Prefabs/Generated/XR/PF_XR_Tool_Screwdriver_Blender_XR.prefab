@@ -153,7 +153,7 @@ GameObject:
   - component: {fileID: 768871856208515065}
   - component: {fileID: 3654949259644194084}
   - component: {fileID: 8318652071115748652}
-  - component: {fileID: 4898024178930383346}
+  - component: {fileID: 4958818415711306952}
   m_Layer: 8
   m_Name: PF_XR_Tool_Screwdriver_Blender_XR
   m_TagString: Untagged
@@ -388,7 +388,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mass: 1
   useContinuousCollision: 0
---- !u!114 &4898024178930383346
+--- !u!114 &4958818415711306952
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -397,11 +397,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 5527329752274490319}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2b0da17c9cea8f24695f2d6ae803feb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   manifest:
-    AssetId: xr_tool_screwdriver_blender
+    AssetId: xr_tool_screwdriver
     Category: 1
     TriangleBudget: 8000
     MaterialBudget: 4

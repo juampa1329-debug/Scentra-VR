@@ -109,7 +109,7 @@ GameObject:
   - component: {fileID: 7935275811792633417}
   - component: {fileID: 1815038723125650749}
   - component: {fileID: 1048617413250297366}
-  - component: {fileID: 6890647518961356008}
+  - component: {fileID: 5435829754386965265}
   m_Layer: 8
   m_Name: PF_XR_DC_Cable_Negative_Blender_XR
   m_TagString: Untagged
@@ -377,7 +377,7 @@ MonoBehaviour:
   polarity: 0
   cableFamily: dc
   energized: 0
---- !u!114 &6890647518961356008
+--- !u!114 &5435829754386965265
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -386,11 +386,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 7384125810969245694}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2b0da17c9cea8f24695f2d6ae803feb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   manifest:
-    AssetId: xr_dc_cable_negative_blender
+    AssetId: xr_dc_cable_negative
     Category: 3
     TriangleBudget: 8000
     MaterialBudget: 4

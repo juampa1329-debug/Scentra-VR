@@ -199,7 +199,7 @@ GameObject:
   - component: {fileID: 2658391508219324443}
   - component: {fileID: 8268339630547275299}
   - component: {fileID: 2408723864727107217}
-  - component: {fileID: 4515598128199096838}
+  - component: {fileID: 1783039515465943643}
   m_Layer: 8
   m_Name: PF_XR_SolarPanel_Blender_XR
   m_TagString: Untagged
@@ -435,7 +435,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mass: 8
   useContinuousCollision: 1
---- !u!114 &4515598128199096838
+--- !u!114 &1783039515465943643
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -444,11 +444,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2220383147485004692}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2b0da17c9cea8f24695f2d6ae803feb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   manifest:
-    AssetId: xr_solarpanel_blender
+    AssetId: xr_solarpanel
     Category: 2
     TriangleBudget: 12000
     MaterialBudget: 8

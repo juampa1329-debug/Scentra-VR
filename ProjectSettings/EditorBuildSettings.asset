@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_Project/Scenes/Boot/SCN_QuestBoot.unity
+    guid: 58ebdffbf6b1e3c4f842834b44c5f151
+  - enabled: 1
     path: Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity
     guid: 2fd985cffd7f4c2a8fb33c03c85ee128
   m_configObjects:

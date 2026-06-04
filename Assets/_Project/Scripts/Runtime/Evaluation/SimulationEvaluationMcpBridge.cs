@@ -21,6 +21,7 @@ namespace Scentra.PanelesVR.Evaluation
         [SerializeField] private bool detectProceduralErrors = true;
         [SerializeField] private bool detectSafetyViolations = true;
         [SerializeField] private bool finalizeOnApplicationQuit;
+        [SerializeField] private bool enableInPlayerBuilds;
 
         private const string ProtocolVersion = "simulation-evaluation-mcp.v1";
         private int _sequence;
@@ -31,6 +32,13 @@ namespace Scentra.PanelesVR.Evaluation
 
         private void Start()
         {
+            if (!Application.isEditor && !enableInPlayerBuilds)
+            {
+                Debug.Log("SimulationEvaluationMcpBridge disabled in player build. Runtime evaluation uses local systems.");
+                enabled = false;
+                return;
+            }
+
             if (TrainingSessionRuntime.Instance == null)
             {
                 Debug.LogWarning("SimulationEvaluationMcpBridge could not find TrainingSessionRuntime.");
@@ -39,7 +47,7 @@ namespace Scentra.PanelesVR.Evaluation
 
             _eventBus = TrainingSessionRuntime.Instance.EventBus;
             _eventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
-            Directory.CreateDirectory(CommandDirectory);
+            TryEnsureCommandDirectory();
         }
 
         private void OnDestroy()
@@ -122,7 +130,8 @@ namespace Scentra.PanelesVR.Evaluation
 
         private void QueueCommand(string action, Dictionary<string, object> payload)
         {
-            Directory.CreateDirectory(CommandDirectory);
+            if (!TryEnsureCommandDirectory())
+                return;
 
             var commandId = Guid.NewGuid().ToString("D");
             var envelope = new Dictionary<string, object>
@@ -136,7 +145,28 @@ namespace Scentra.PanelesVR.Evaluation
 
             var orderedName = $"{DateTime.UtcNow.Ticks:D19}_{_sequence++:D6}_{action}_{commandId}.json";
             var path = Path.Combine(CommandDirectory, orderedName);
-            File.WriteAllText(path, ToJson(envelope));
+            try
+            {
+                File.WriteAllText(path, ToJson(envelope));
+            }
+            catch (Exception exception)
+            {
+                Debug.LogWarning($"SimulationEvaluationMcpBridge could not write command '{action}': {exception.Message}");
+            }
+        }
+
+        private bool TryEnsureCommandDirectory()
+        {
+            try
+            {
+                Directory.CreateDirectory(CommandDirectory);
+                return true;
+            }
+            catch (Exception exception)
+            {
+                Debug.LogWarning($"SimulationEvaluationMcpBridge command directory unavailable: {exception.Message}");
+                return false;
+            }
         }
 
         private static string ToJson(object value)

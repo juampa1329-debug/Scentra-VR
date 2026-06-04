@@ -1,7 +1,11 @@
 ﻿[Ll]ibrary/
 [At]tributes/
 [Bc]uild/
+[Bb]uilds/
 [Ll]ogs/
+[.]utmp/
 [Uu]nityPackageManager/
 [Oo]bj/
 [Mm]emoryCaptures/
+unity-*.log
+unity-test-results*.xml

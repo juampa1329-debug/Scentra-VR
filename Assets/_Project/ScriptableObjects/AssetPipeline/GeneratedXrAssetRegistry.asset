@@ -23,7 +23,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 2978
-    GeneratedAtUtc: 2026-06-04T15:09:05.2037367Z
+    GeneratedAtUtc: 2026-06-04T16:12:52.8757980Z
   - AssetId: xr_solarpanelsupport_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_SolarPanelSupport_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarPanelSupport_Blender_XR.prefab
@@ -34,7 +34,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 656
-    GeneratedAtUtc: 2026-06-04T15:09:05.4120065Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.0962982Z
   - AssetId: xr_dc_cable_negative_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Negative_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Negative_Blender_XR.prefab
@@ -45,7 +45,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 2336
-    GeneratedAtUtc: 2026-06-04T15:09:04.9602868Z
+    GeneratedAtUtc: 2026-06-04T16:12:52.6367916Z
   - AssetId: xr_dc_cable_positive_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Cable_Positive_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Cable_Positive_Blender_XR.prefab
@@ -56,7 +56,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 2336
-    GeneratedAtUtc: 2026-06-04T15:09:05.7214932Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.4096611Z
   - AssetId: xr_dc_terminal_negative_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Negative_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Negative_Blender_XR.prefab
@@ -67,7 +67,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 128
-    GeneratedAtUtc: 2026-06-04T15:09:05.6183149Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.3041606Z
   - AssetId: xr_dc_terminal_positive_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_DC_Terminal_Positive_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_DC_Terminal_Positive_Blender_XR.prefab
@@ -78,7 +78,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 128
-    GeneratedAtUtc: 2026-06-04T15:09:05.3004460Z
+    GeneratedAtUtc: 2026-06-04T16:12:52.9906629Z
   - AssetId: xr_solarinverter_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_SolarInverter_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_SolarInverter_Blender_XR.prefab
@@ -89,7 +89,7 @@ MonoBehaviour:
     ColliderCount: 5
     RigidbodyCount: 1
     TriangleCount: 1192
-    GeneratedAtUtc: 2026-06-04T15:09:05.0759706Z
+    GeneratedAtUtc: 2026-06-04T16:12:52.7536932Z
   - AssetId: xr_tool_drill_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Drill_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Drill_Blender_XR.prefab
@@ -100,7 +100,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 204
-    GeneratedAtUtc: 2026-06-04T15:09:05.9242032Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.6149830Z
   - AssetId: xr_tool_multimeter_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Multimeter_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab
@@ -111,7 +111,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 2112
-    GeneratedAtUtc: 2026-06-04T15:09:05.5135086Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.2027826Z
   - AssetId: xr_tool_screwdriver_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Screwdriver_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab
@@ -122,7 +122,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 600
-    GeneratedAtUtc: 2026-06-04T15:09:06.0304613Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.7166083Z
   - AssetId: xr_tool_wrench_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_Tool_Wrench_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab
@@ -133,7 +133,7 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 232
-    GeneratedAtUtc: 2026-06-04T15:09:05.8257777Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.5132682Z
   - AssetId: xr_modularsolarroof_blender
     ModelPath: Assets/_Project/Art/Models/Generated/Optimized/XR_ModularSolarRoof_Blender.fbx
     PrefabPath: Assets/_Project/Prefabs/Generated/XR/PF_XR_ModularSolarRoof_Blender_XR.prefab
@@ -144,4 +144,4 @@ MonoBehaviour:
     ColliderCount: 1
     RigidbodyCount: 1
     TriangleCount: 324
-    GeneratedAtUtc: 2026-06-04T15:09:06.1377504Z
+    GeneratedAtUtc: 2026-06-04T16:12:53.8199944Z

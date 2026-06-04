@@ -1,7 +1,11 @@
+using System;
 using System.IO;
 using System.Linq;
 using System.Text;
+using Scentra.PanelesVR.AssetPipeline;
+using Scentra.PanelesVR.Core;
 using UnityEditor;
+using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
 using UnityEditor.XR.Management;
 using UnityEditor.XR.Management.Metadata;
@@ -21,12 +25,14 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
     {
         private const string UrpAssetPath = "Assets/_Project/Settings/Rendering/URP_Quest.asset";
         private const string UrpRendererAssetPath = "Assets/_Project/Settings/Rendering/URP_Quest_Renderer.asset";
+        private const string BootScenePath = "Assets/_Project/Scenes/Boot/SCN_QuestBoot.unity";
         private const string ScenePath = "Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity";
         private const string XrRootPath = "Assets/XR";
         private const string PerBuildTargetSettingsPath = "Assets/XR/XRGeneralSettingsPerBuildTarget.asset";
         private const string AndroidManagerPath = "Assets/XR/AndroidXRManagerSettings.asset";
         private const string StandaloneManagerPath = "Assets/XR/StandaloneXRManagerSettings.asset";
         private const string ReadinessReportPath = "Assets/_Project/Docs/QA/QuestImmersiveReadinessReport.md";
+        private const string DevelopmentApkPath = "Builds/Android/InstalacionPanelesVR-QuestDev.apk";
 
         [MenuItem("Scentra/Project Setup/Configure Quest XR Project")]
         public static void ConfigureQuestXrProject()
@@ -36,7 +42,9 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
             ConfigureXrManagement();
             ConfigureOpenXrFeatures();
             ConfigureQualitySettings();
+            CreateOrUpdateBootScene();
             ConfigureBuildScenes();
+            RepairGeneratedQuestPrefabs();
             ConfigureQuestSceneGuards();
             WriteReadinessReport();
             AssetDatabase.SaveAssets();
@@ -47,6 +55,28 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
         public static void SwitchActiveBuildTargetToAndroid()
         {
             EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.Android, BuildTarget.Android);
+        }
+
+        [MenuItem("Scentra/Project Setup/Build Quest Development APK")]
+        public static void BuildQuestDevelopmentApk()
+        {
+            ConfigureQuestXrProject();
+            Directory.CreateDirectory(Path.GetDirectoryName(DevelopmentApkPath));
+
+            var buildOptions = new BuildPlayerOptions
+            {
+                scenes = EditorBuildSettings.scenes.Where(scene => scene.enabled).Select(scene => scene.path).ToArray(),
+                locationPathName = DevelopmentApkPath,
+                target = BuildTarget.Android,
+                targetGroup = BuildTargetGroup.Android,
+                options = BuildOptions.Development | BuildOptions.AllowDebugging
+            };
+
+            var report = BuildPipeline.BuildPlayer(buildOptions);
+            if (report.summary.result != BuildResult.Succeeded)
+                throw new InvalidOperationException($"Quest development APK build failed: {report.summary.result}");
+
+            Debug.Log($"Quest development APK built: {DevelopmentApkPath}");
         }
 
         private static void ConfigurePlayerSettings()
@@ -62,7 +92,7 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.MTRendering = true;
             PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, false);
-            PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { GraphicsDeviceType.Vulkan });
+            PlayerSettings.SetGraphicsAPIs(BuildTarget.Android, new[] { GraphicsDeviceType.Vulkan, GraphicsDeviceType.OpenGLES3 });
         }
 
         private static void ConfigureXrManagement()
@@ -256,8 +286,128 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
 
             EditorBuildSettings.scenes = new[]
             {
+                new EditorBuildSettingsScene(BootScenePath, true),
                 new EditorBuildSettingsScene(ScenePath, true)
             };
+        }
+
+        private static void CreateOrUpdateBootScene()
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(BootScenePath));
+
+            var currentScenePath = SceneManager.GetActiveScene().path;
+            var scene = File.Exists(BootScenePath)
+                ? EditorSceneManager.OpenScene(BootScenePath, OpenSceneMode.Single)
+                : EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+
+            var bootRoot = GameObject.Find("Quest Boot Runtime");
+            if (bootRoot == null)
+                bootRoot = new GameObject("Quest Boot Runtime");
+
+            if (bootRoot.GetComponent<QuestBootLoader>() == null)
+                bootRoot.AddComponent<QuestBootLoader>();
+
+            var camera = UnityEngine.Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                .FirstOrDefault(item => item.gameObject.scene == scene);
+            if (camera == null)
+            {
+                var cameraObject = new GameObject("Boot Camera");
+                camera = cameraObject.AddComponent<Camera>();
+                cameraObject.transform.position = new Vector3(0f, 1.6f, -1f);
+            }
+
+            camera.tag = "MainCamera";
+            camera.clearFlags = CameraClearFlags.SolidColor;
+            camera.backgroundColor = new Color(0.02f, 0.025f, 0.03f);
+            camera.nearClipPlane = 0.05f;
+            camera.farClipPlane = 20f;
+
+            if (!UnityEngine.Object.FindObjectsByType<Light>(FindObjectsInactive.Include, FindObjectsSortMode.None)
+                    .Any(item => item.gameObject.scene == scene))
+            {
+                var lightObject = new GameObject("Boot Light");
+                var light = lightObject.AddComponent<Light>();
+                light.type = LightType.Directional;
+                light.intensity = 0.4f;
+                lightObject.transform.rotation = Quaternion.Euler(45f, -30f, 0f);
+            }
+
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene, BootScenePath);
+
+            if (!string.IsNullOrWhiteSpace(currentScenePath) && currentScenePath != BootScenePath && File.Exists(currentScenePath))
+                EditorSceneManager.OpenScene(currentScenePath, OpenSceneMode.Single);
+        }
+
+        private static void RepairGeneratedQuestPrefabs()
+        {
+            const string prefabFolder = "Assets/_Project/Prefabs/Generated/XR";
+            if (!Directory.Exists(prefabFolder))
+                return;
+
+            foreach (var prefabPath in Directory.GetFiles(prefabFolder, "*.prefab", SearchOption.TopDirectoryOnly))
+            {
+                var root = PrefabUtility.LoadPrefabContents(prefabPath);
+                try
+                {
+                    var repaired = false;
+                    foreach (var transform in root.GetComponentsInChildren<Transform>(true))
+                    {
+                        var removed = GameObjectUtility.RemoveMonoBehavioursWithMissingScript(transform.gameObject);
+                        repaired |= removed > 0;
+                    }
+
+                    EnsureQuestAssetManifest(root, prefabPath);
+                    PrefabUtility.SaveAsPrefabAsset(root, prefabPath);
+                    if (repaired)
+                        Debug.Log($"Repaired missing scripts in {prefabPath}");
+                }
+                finally
+                {
+                    PrefabUtility.UnloadPrefabContents(root);
+                }
+            }
+        }
+
+        private static void EnsureQuestAssetManifest(GameObject root, string prefabPath)
+        {
+            var component = root.GetComponent<QuestAssetManifestComponent>();
+            if (component == null)
+                component = root.AddComponent<QuestAssetManifestComponent>();
+
+            var assetId = Path.GetFileNameWithoutExtension(prefabPath)
+                .Replace("PF_XR_", "xr_")
+                .Replace("_Blender_XR", string.Empty)
+                .ToLowerInvariant();
+            var category = InferQuestCategory(prefabPath);
+
+            var serialized = new SerializedObject(component);
+            var manifest = serialized.FindProperty("manifest");
+            manifest.FindPropertyRelative("AssetId").stringValue = assetId;
+            manifest.FindPropertyRelative("Category").enumValueIndex = (int)category;
+            manifest.FindPropertyRelative("TriangleBudget").intValue = category == QuestAssetCategory.SolarPanel ? 12000 : 8000;
+            manifest.FindPropertyRelative("MaterialBudget").intValue = category == QuestAssetCategory.SolarPanel ? 8 : 4;
+            manifest.FindPropertyRelative("RequiresCollider").boolValue = true;
+            manifest.FindPropertyRelative("RequiresLods").boolValue = true;
+            manifest.FindPropertyRelative("QuestReady").boolValue = true;
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(component);
+        }
+
+        private static QuestAssetCategory InferQuestCategory(string path)
+        {
+            var name = Path.GetFileNameWithoutExtension(path).ToLowerInvariant();
+            if (name.Contains("support") || name.Contains("roof") || name.Contains("mount"))
+                return QuestAssetCategory.Mount;
+            if (name.Contains("inverter") || name.Contains("terminal") || name.Contains("socket"))
+                return QuestAssetCategory.Socket;
+            if (name.Contains("solarpanel"))
+                return QuestAssetCategory.SolarPanel;
+            if (name.Contains("cable"))
+                return QuestAssetCategory.Cable;
+            if (name.Contains("tool"))
+                return QuestAssetCategory.GrabbableTool;
+            return QuestAssetCategory.StaticProp;
         }
 
         private static void ConfigureQuestSceneGuards()
@@ -293,7 +443,7 @@ namespace Scentra.PanelesVR.EditorTools.Configuration
 
         private static void EnsureSingleRuntimeCamera(Scene scene)
         {
-            foreach (var camera in Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            foreach (var camera in UnityEngine.Object.FindObjectsByType<Camera>(FindObjectsInactive.Include, FindObjectsSortMode.None))
             {
                 if (camera.gameObject.scene != scene)
                     continue;

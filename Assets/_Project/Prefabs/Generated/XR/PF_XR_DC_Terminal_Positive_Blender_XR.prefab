@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 8746751298913179966}
   - component: {fileID: 6772486667432395133}
   - component: {fileID: 1773662479645126596}
-  - component: {fileID: 6020888454238792196}
+  - component: {fileID: 3928452441167606300}
   m_Layer: 8
   m_Name: PF_XR_DC_Terminal_Positive_Blender_XR
   m_TagString: Untagged
@@ -134,7 +134,7 @@ MonoBehaviour:
   requiredCableFamily: dc
   lockConnectorOnCorrectConnection: 1
   requiresDeEnergizedConnection: 1
---- !u!114 &6020888454238792196
+--- !u!114 &3928452441167606300
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -143,11 +143,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 3189962540752107367}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 0}
+  m_Script: {fileID: 11500000, guid: 2b0da17c9cea8f24695f2d6ae803feb6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   manifest:
-    AssetId: xr_dc_terminal_positive_blender
+    AssetId: xr_dc_terminal_positive
     Category: 4
     TriangleBudget: 8000
     MaterialBudget: 4
