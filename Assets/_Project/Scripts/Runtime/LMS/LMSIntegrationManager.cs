@@ -31,12 +31,12 @@ namespace Scentra.PanelesVR.LMS
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.EvaluationFinalized, OnEvaluationFinalized);
+            RuntimeServices.Subscribe(SimulationEventTypes.EvaluationFinalized, OnEvaluationFinalized);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.EvaluationFinalized, OnEvaluationFinalized);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.EvaluationFinalized, OnEvaluationFinalized);
         }
 
         private void OnEvaluationFinalized(ISimulationEvent evt)
@@ -44,7 +44,7 @@ namespace Scentra.PanelesVR.LMS
             if (_exported)
                 return;
 
-            var result = FindFirstObjectByType<EvaluationManager>()?.CurrentResult;
+            var result = RuntimeServices.Resolve<EvaluationManager>()?.CurrentResult;
             if (result == null)
                 result = ResultFromEvent(evt);
 
@@ -117,7 +117,7 @@ namespace Scentra.PanelesVR.LMS
 
         private void PublishLmsExported(TrainingEvaluationRecord record)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 "lms_record_exported",
                 "lms",
                 true,

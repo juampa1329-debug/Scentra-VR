@@ -30,14 +30,12 @@ namespace Scentra.PanelesVR.Feedback
 
         private void OnEnable()
         {
-            if (TrainingSessionRuntime.Instance != null)
-                TrainingSessionRuntime.Instance.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            if (TrainingSessionRuntime.Instance != null)
-                TrainingSessionRuntime.Instance.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent simulationEvent)

@@ -1,3 +1,4 @@
+using Scentra.PanelesVR.Core;
 using Scentra.PanelesVR.Events;
 using Scentra.PanelesVR.Interactions;
 using Scentra.PanelesVR.Procedure;
@@ -12,7 +13,7 @@ namespace Scentra.PanelesVR.Electrical
         private void Awake()
         {
             if (polarityValidator == null)
-                polarityValidator = FindFirstObjectByType<PolarityValidator>();
+                polarityValidator = RuntimeServices.Resolve<PolarityValidator>();
         }
 
         public ElectricalConnectionResult Validate(ElectricalCable cable, ElectricalSocket socket)
@@ -20,7 +21,7 @@ namespace Scentra.PanelesVR.Electrical
             if (cable == null || socket == null)
                 return new ElectricalConnectionResult(false, SimulationEventTypes.ElectricalConnectionIncomplete, "incomplete_connection", false);
 
-            var procedure = Object.FindFirstObjectByType<MultiStepProcedureManager>();
+            var procedure = RuntimeServices.Resolve<MultiStepProcedureManager>();
             if (procedure != null && cable.Polarity == CablePolarity.Positive && !procedure.CanPerformStep(ProcedureStepIds.ConnectPositive))
                 return new ElectricalConnectionResult(false, SimulationEventTypes.ElectricalConnectionIncomplete, "wrong_procedure_step", false);
 

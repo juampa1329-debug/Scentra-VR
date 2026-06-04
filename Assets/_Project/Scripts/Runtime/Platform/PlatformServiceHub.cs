@@ -27,16 +27,17 @@ namespace Scentra.PanelesVR.Platform
 
         private void Awake()
         {
-            EventBus = Core.TrainingSessionRuntime.Instance?.EventBus;
-            XR = FindFirstObjectByType<XRInteractionLayerManager>();
-            Procedure = FindFirstObjectByType<MultiStepProcedureManager>();
-            Evaluation = FindFirstObjectByType<EvaluationManager>();
-            Analytics = FindFirstObjectByType<AnalyticsManager>();
-            Feedback = FindFirstObjectByType<FeedbackManager>();
-            Safety = FindFirstObjectByType<SafetyManager>();
-            Tools = FindFirstObjectByType<XRToolManager>();
-            Instructor = FindFirstObjectByType<AIInstructorManager>();
-            LMS = FindFirstObjectByType<LMSIntegrationManager>();
+            EventBus = Core.RuntimeServices.EventBus;
+            XR = Core.RuntimeServices.Resolve<XRInteractionLayerManager>();
+            Procedure = Core.RuntimeServices.Resolve<MultiStepProcedureManager>();
+            Evaluation = Core.RuntimeServices.Resolve<EvaluationManager>();
+            Analytics = Core.RuntimeServices.Resolve<AnalyticsManager>();
+            Feedback = Core.RuntimeServices.Resolve<FeedbackManager>();
+            Safety = Core.RuntimeServices.Resolve<SafetyManager>();
+            Tools = Core.RuntimeServices.Resolve<XRToolManager>();
+            Instructor = Core.RuntimeServices.Resolve<AIInstructorManager>();
+            LMS = Core.RuntimeServices.Resolve<LMSIntegrationManager>();
+            Core.ServiceRegistry.Register(this);
         }
     }
 }

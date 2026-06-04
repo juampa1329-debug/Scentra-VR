@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="3" result="Passed" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0,0303071">
+  <test-suite type="TestSuite" id="1000" name="Instalacion de Paneles VR" fullname="Instalacion de Paneles VR" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.030307" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1005" name="Assembly-CSharp-Editor.dll" fullname="C:/Scentra VR/Library/ScriptAssemblies/Assembly-CSharp-Editor.dll" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.025548" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="34516" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1006" name="Scentra" fullname="Scentra" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.025353" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1007" name="PanelesVR" fullname="Scentra.PanelesVR" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.025295" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestSuite" id="1008" name="Tests" fullname="Scentra.PanelesVR.Tests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.025219" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="TestFixture" id="1001" name="SolarPlatformRegressionTests" fullname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests" classname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.024533" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1002" name="ProcedureDefinitionCreatesOrderedRuntimeSteps" fullname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests.ProcedureDefinitionCreatesOrderedRuntimeSteps" methodname="ProcedureDefinitionCreatesOrderedRuntimeSteps" classname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests" runstate="Runnable" seed="682036362" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.012432" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1004" name="ScoringEngineAppliesSafetyPenaltyAndKeepsCategoryWeights" fullname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests.ScoringEngineAppliesSafetyPenaltyAndKeepsCategoryWeights" methodname="ScoringEngineAppliesSafetyPenaltyAndKeepsCategoryWeights" classname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests" runstate="Runnable" seed="1979848133" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.003248" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1003" name="SequenceValidatorRejectsSkippedPanelInstallation" fullname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests.SequenceValidatorRejectsSkippedPanelInstallation" methodname="SequenceValidatorRejectsSkippedPanelInstallation" classname="Scentra.PanelesVR.Tests.SolarPlatformRegressionTests" runstate="Runnable" seed="811368344" result="Passed" start-time="2026-06-04 02:49:41Z" end-time="2026-06-04 02:49:41Z" duration="0.001140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: C:/Users/Juampa/AppData/LocalLow/Scentra/Instalacion de Paneles VR\TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

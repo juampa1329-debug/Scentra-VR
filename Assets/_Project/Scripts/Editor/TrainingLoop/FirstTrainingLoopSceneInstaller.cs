@@ -2,6 +2,8 @@ using System.IO;
 using Scentra.PanelesVR.Assessment;
 using Scentra.PanelesVR.AIInstructor;
 using Scentra.PanelesVR.Electrical;
+using Scentra.PanelesVR.EditorTools.Procedure;
+using Scentra.PanelesVR.EditorTools.QA;
 using Scentra.PanelesVR.Events;
 using Scentra.PanelesVR.Feedback;
 using Scentra.PanelesVR.LMS;
@@ -29,6 +31,8 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
         private const string ScrewdriverPrefabPath = "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Screwdriver_Blender_XR.prefab";
         private const string WrenchPrefabPath = "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Wrench_Blender_XR.prefab";
         private const string MultimeterPrefabPath = "Assets/_Project/Prefabs/Generated/XR/PF_XR_Tool_Multimeter_Blender_XR.prefab";
+        private const bool ShowDebugMarkersInScene = false;
+        private const bool ShowDebugMarkersInPlay = false;
 
         [MenuItem("Scentra/Training Loop/Install First Panel Placement Loop")]
         public static void InstallFirstPanelPlacementLoop()
@@ -38,7 +42,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
 
             var runtimeRoot = GameObject.Find("SYS_TrainingSessionRuntime") ?? new GameObject("SYS_TrainingSessionRuntime");
             AddIfMissing<ProcedureManager>(runtimeRoot);
-            AddIfMissing<EvaluationManager>(runtimeRoot);
+            var evaluationManager = AddIfMissing<EvaluationManager>(runtimeRoot);
             var feedbackManager = AddIfMissing<FeedbackManager>(runtimeRoot);
             AssignFeedbackRules(feedbackManager);
             AddIfMissing<AIInstructorManager>(runtimeRoot);
@@ -53,8 +57,10 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             AddIfMissing<LMSIntegrationManager>(runtimeRoot);
             var scenarioController = AddIfMissing<SolarInstallationScenarioController>(runtimeRoot);
             SetSerializedBool(scenarioController, "completeSessionAutomatically", false);
-            AddIfMissing<ScoreDisplayUI>(runtimeRoot);
-            AddIfMissing<MultiStepProcedureManager>(runtimeRoot);
+            var scoreDisplay = AddIfMissing<ScoreDisplayUI>(runtimeRoot);
+            ConfigureTrainingDisplay(scoreDisplay);
+            var multiStepProcedure = AddIfMissing<MultiStepProcedureManager>(runtimeRoot);
+            SolarProcedureConfigurationInstaller.AssignTo(multiStepProcedure, evaluationManager);
             AddIfMissing<ProceduralFeedbackManager>(runtimeRoot);
             if (runtimeRoot.GetComponent<TrainingLoopManager>() == null)
                 runtimeRoot.AddComponent<TrainingLoopManager>();
@@ -75,6 +81,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             EnsureProcedureCheckpoint("CHK_FixSupport", ProcedureStepIds.FixSupport, SimulationEventTypes.SupportFixed, new Vector3(0.45f, 1.15f, 2.55f), new Color(0.95f, 0.5f, 0.18f), false);
             EnsureProcedureCheckpoint("CHK_ValidatePolarity", ProcedureStepIds.ValidatePolarity, SimulationEventTypes.PolarityVerified, new Vector3(1.2f, 1.55f, 1.65f), new Color(0.2f, 0.45f, 1f), false);
             EnsureProcedureCheckpoint("CHK_VerifyConnections", ProcedureStepIds.VerifyConnections, SimulationEventTypes.ConnectionsVerified, new Vector3(1.55f, 1.55f, 1.65f), new Color(0.2f, 0.8f, 0.95f), false);
+            EnsureActivationSwitch("EQ_DC_DisconnectSwitch", new Vector3(1.9f, 1.28f, 1.74f));
             EnsureProcedureCheckpoint("CHK_ActivateSystem", ProcedureStepIds.ActivateSystem, SimulationEventTypes.SystemActivated, new Vector3(1.9f, 1.55f, 1.65f), new Color(1f, 0.22f, 0.15f));
             EnsureHazardZone("HAZ_InverterElectricalZone", new Vector3(1.45f, 1.25f, 2.1f), new Vector3(1.2f, 1.5f, 0.8f));
             EnsureToolTarget("TGT_InstallSupport_Drill", XRToolType.Drill, SimulationEventTypes.SupportInstalled, ProcedureStepIds.InstallSupport, new Vector3(-0.2f, 1.28f, 2.35f), new Color(0.9f, 0.65f, 0.2f));
@@ -82,6 +89,8 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             EnsureToolTarget("TGT_TorqueCheck_Wrench", XRToolType.Wrench, SimulationEventTypes.ToolUsed, ProcedureStepIds.FixSupport, new Vector3(0.7f, 1.28f, 2.35f), new Color(0.75f, 0.75f, 0.25f));
             EnsureToolTarget("TGT_ValidatePolarity_Multimeter", XRToolType.Multimeter, SimulationEventTypes.PolarityVerified, ProcedureStepIds.ValidatePolarity, new Vector3(1.2f, 1.35f, 1.85f), new Color(0.2f, 0.45f, 1f));
             EnsureToolTarget("TGT_VerifyConnections_Pliers", XRToolType.ElectricalPliers, SimulationEventTypes.ConnectionsVerified, ProcedureStepIds.VerifyConnections, new Vector3(1.55f, 1.35f, 1.85f), new Color(0.2f, 0.8f, 0.95f));
+
+            SolarScenarioInteractionAuditor.RepairOpenScene(false);
 
             EditorSceneManager.MarkSceneDirty(EditorSceneManager.GetActiveScene());
             EditorSceneManager.SaveScene(EditorSceneManager.GetActiveScene());
@@ -137,6 +146,25 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             serialized.ApplyModifiedPropertiesWithoutUndo();
         }
 
+        private static void ConfigureTrainingDisplay(ScoreDisplayUI scoreDisplay)
+        {
+            var serialized = new SerializedObject(scoreDisplay);
+            var offset = serialized.FindProperty("localOffset");
+            if (offset != null)
+                offset.vector3Value = new Vector3(-1.65f, 1.35f, 1.05f);
+
+            var showDetailed = serialized.FindProperty("showDetailedMetricsDuringTraining");
+            if (showDetailed != null)
+                showDetailed.boolValue = false;
+
+            var showScore = serialized.FindProperty("showScoreDuringTraining");
+            if (showScore != null)
+                showScore.boolValue = false;
+
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+            EditorUtility.SetDirty(scoreDisplay);
+        }
+
         private static void EnsurePrefabInstance(string prefabPath, string instanceName, Vector3 position, Quaternion rotation)
         {
             if (GameObject.Find(instanceName) != null)
@@ -178,7 +206,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
                 {
                     name = $"MAT_{instanceName}"
                 };
-                material.color = new Color(0.12f, 0.12f, 0.14f);
+                SetMaterialColor(material, new Color(0.12f, 0.12f, 0.14f));
                 instance.GetComponent<MeshRenderer>().sharedMaterial = material;
             }
 
@@ -231,17 +259,14 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
                 target.name = objectName;
                 target.transform.position = position;
                 target.transform.localScale = new Vector3(0.18f, 0.18f, 0.18f);
-                var material = new Material(Shader.Find("Universal Render Pipeline/Lit"))
-                {
-                    name = $"MAT_{objectName}"
-                };
-                material.color = color;
+                var material = CreateRuntimeMaterial($"MAT_{objectName}", color);
                 target.GetComponent<MeshRenderer>().sharedMaterial = material;
             }
 
             var collider = target.GetComponent<BoxCollider>();
             collider.isTrigger = true;
             collider.size = new Vector3(1.6f, 1.6f, 1.6f);
+            ConfigureMarker(target, color, Vector3.Scale(target.transform.localScale, collider.size), TrainingMarkerShape.Cube, objectName);
 
             var zone = target.GetComponent<ToolTargetZone>() ?? target.AddComponent<ToolTargetZone>();
             var serialized = new SerializedObject(zone);
@@ -263,17 +288,14 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
                 checkpoint.transform.position = position;
                 checkpoint.transform.localScale = new Vector3(0.28f, 0.08f, 0.28f);
 
-                var material = new Material(Shader.Find("Universal Render Pipeline/Lit"))
-                {
-                    name = $"MAT_{objectName}"
-                };
-                material.color = color;
+                var material = CreateRuntimeMaterial($"MAT_{objectName}", color);
                 checkpoint.GetComponent<MeshRenderer>().sharedMaterial = material;
             }
 
             var collider = checkpoint.GetComponent<BoxCollider>();
             collider.isTrigger = true;
             collider.size = new Vector3(1.4f, 1.2f, 1.4f);
+            ConfigureMarker(checkpoint, color, Vector3.Scale(checkpoint.transform.localScale, collider.size), TrainingMarkerShape.Cube, objectName);
 
             var system = checkpoint.GetComponent<ProcedureCheckpointSystem>() ?? checkpoint.AddComponent<ProcedureCheckpointSystem>();
             var serialized = new SerializedObject(system);
@@ -299,6 +321,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             }
 
             label.text = $"{stepId}\n{eventType}";
+            label.gameObject.SetActive(ShowDebugMarkersInScene || ShowDebugMarkersInPlay);
         }
 
         private static void EnsureHazardZone(string objectName, Vector3 position, Vector3 size)
@@ -312,11 +335,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
                 zone.transform.localScale = size;
 
                 var renderer = zone.GetComponent<MeshRenderer>();
-                var material = new Material(Shader.Find("Universal Render Pipeline/Lit"))
-                {
-                    name = $"MAT_{objectName}"
-                };
-                material.color = new Color(1f, 0.08f, 0.04f, 0.18f);
+                var material = CreateRuntimeMaterial($"MAT_{objectName}", new Color(1f, 0.08f, 0.04f, 0.18f));
                 renderer.sharedMaterial = material;
                 renderer.enabled = false;
             }
@@ -324,6 +343,7 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             var collider = zone.GetComponent<BoxCollider>();
             collider.isTrigger = true;
             collider.size = Vector3.one;
+            ConfigureMarker(zone, new Color(1f, 0.08f, 0.04f, 0.35f), size, TrainingMarkerShape.Cube, objectName);
 
             var hazard = zone.GetComponent<SafetyHazardZone>() ?? zone.AddComponent<SafetyHazardZone>();
             var serialized = new SerializedObject(hazard);
@@ -331,6 +351,63 @@ namespace Scentra.PanelesVR.EditorTools.TrainingLoop
             serialized.FindProperty("hazardCode").stringValue = "electrical_hazard_zone_entry";
             serialized.FindProperty("learnerMessage").stringValue = "Zona electrica peligrosa. Mantente en el area segura de trabajo.";
             serialized.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        private static void EnsureActivationSwitch(string objectName, Vector3 position)
+        {
+            var switchObject = GameObject.Find(objectName);
+            if (switchObject == null)
+            {
+                switchObject = GameObject.CreatePrimitive(PrimitiveType.Cube);
+                switchObject.name = objectName;
+                switchObject.transform.position = position;
+                switchObject.transform.localScale = new Vector3(0.18f, 0.28f, 0.08f);
+                switchObject.GetComponent<MeshRenderer>().sharedMaterial = CreateRuntimeMaterial("MAT_DC_DisconnectSwitch", new Color(0.08f, 0.09f, 0.1f));
+
+                var lever = GameObject.CreatePrimitive(PrimitiveType.Cube);
+                lever.name = "Lever";
+                lever.transform.SetParent(switchObject.transform, false);
+                lever.transform.localPosition = new Vector3(0f, 0f, -0.72f);
+                lever.transform.localRotation = Quaternion.Euler(0f, 0f, -25f);
+                lever.transform.localScale = new Vector3(0.18f, 0.05f, 0.08f);
+                lever.GetComponent<MeshRenderer>().sharedMaterial = CreateRuntimeMaterial("MAT_DC_DisconnectLever", new Color(0.85f, 0.08f, 0.06f));
+                UnityEngine.Object.DestroyImmediate(lever.GetComponent<Collider>());
+            }
+        }
+
+        private static void ConfigureMarker(GameObject target, Color color, Vector3 size, TrainingMarkerShape shape, string label)
+        {
+            var marker = target.GetComponent<TrainingMarkerVisual>() ?? target.AddComponent<TrainingMarkerVisual>();
+            marker.Configure(color, size, shape, label, ShowDebugMarkersInScene, ShowDebugMarkersInPlay);
+
+            foreach (var renderer in target.GetComponentsInChildren<Renderer>(true))
+                renderer.enabled = ShowDebugMarkersInScene;
+        }
+
+        private static Material CreateRuntimeMaterial(string materialName, Color color)
+        {
+            var shader = Shader.Find("Universal Render Pipeline/Simple Lit") ??
+                         Shader.Find("Universal Render Pipeline/Lit") ??
+                         Shader.Find("Standard") ??
+                         Shader.Find("Sprites/Default");
+            var material = new Material(shader)
+            {
+                name = materialName
+            };
+            SetMaterialColor(material, color);
+            return material;
+        }
+
+        private static void SetMaterialColor(Material material, Color color)
+        {
+            if (material == null)
+                return;
+
+            if (material.HasProperty("_BaseColor"))
+                material.SetColor("_BaseColor", color);
+            if (material.HasProperty("_Color"))
+                material.SetColor("_Color", color);
+            material.color = color;
         }
     }
 }

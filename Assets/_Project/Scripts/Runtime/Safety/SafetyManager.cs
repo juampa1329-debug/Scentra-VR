@@ -34,12 +34,12 @@ namespace Scentra.PanelesVR.Safety
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent evt)
@@ -63,7 +63,7 @@ namespace Scentra.PanelesVR.Safety
             _safetyScoringEngine.Register(result);
 
             _publishingViolation = true;
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.SafetyViolation,
                 source.ObjectId,
                 false,

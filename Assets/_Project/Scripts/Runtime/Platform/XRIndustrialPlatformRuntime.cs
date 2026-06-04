@@ -22,8 +22,9 @@ namespace Scentra.PanelesVR.Platform
                 gameObject.AddComponent<PlatformServiceHub>();
 
             ActiveModule = pluginRegistry != null ? pluginRegistry.FindModule(activeModuleId) : null;
-            Context = new XRPlatformContext(activeModuleId, activeScenarioId, TrainingSessionRuntime.Instance?.EventBus);
+            Context = new XRPlatformContext(activeModuleId, activeScenarioId, RuntimeServices.EventBus);
             ServiceRegistry.Register(this);
+            ServiceRegistry.Register(Context);
         }
 
         private void Start()

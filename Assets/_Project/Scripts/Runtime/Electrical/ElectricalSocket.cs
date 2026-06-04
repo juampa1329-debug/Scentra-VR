@@ -1,3 +1,4 @@
+using Scentra.PanelesVR.Core;
 using Scentra.PanelesVR.Interactions;
 using UnityEngine;
 
@@ -27,8 +28,8 @@ namespace Scentra.PanelesVR.Electrical
             var trigger = GetComponent<Collider>();
             trigger.isTrigger = true;
 
-            _connectionValidator = FindFirstObjectByType<ConnectionValidator>();
-            _eventSystem = FindFirstObjectByType<ElectricalEventSystem>();
+            _connectionValidator = RuntimeServices.Resolve<ConnectionValidator>();
+            _eventSystem = RuntimeServices.Resolve<ElectricalEventSystem>();
         }
 
         private void OnTriggerEnter(Collider other)

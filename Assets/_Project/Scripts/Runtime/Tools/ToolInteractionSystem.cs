@@ -24,7 +24,7 @@ namespace Scentra.PanelesVR.Tools
         private void Awake()
         {
             _trainingObject = GetComponent<TrainingObject>();
-            _validator = FindFirstObjectByType<ToolValidationSystem>();
+            _validator = RuntimeServices.Resolve<ToolValidationSystem>();
             if (string.IsNullOrWhiteSpace(toolId))
                 toolId = _trainingObject.ObjectId;
         }
@@ -53,7 +53,7 @@ namespace Scentra.PanelesVR.Tools
 
         private void PublishToolEvent(ToolUseResult result, ToolTargetZone target)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 result.EventType,
                 ToolId,
                 result.Correct,

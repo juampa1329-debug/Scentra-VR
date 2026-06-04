@@ -30,11 +30,11 @@ namespace Scentra.PanelesVR.TrainingLoop
 
         private void OnEnable()
         {
-            _disabledByMultiStepManager = disableWhenMultiStepManagerExists && FindFirstObjectByType<Procedure.MultiStepProcedureManager>() != null;
+            _disabledByMultiStepManager = disableWhenMultiStepManagerExists && RuntimeServices.Resolve<Procedure.MultiStepProcedureManager>() != null;
             if (_disabledByMultiStepManager)
                 return;
 
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
             PublishStepStarted(StepGrabPanel);
         }
 
@@ -43,7 +43,7 @@ namespace Scentra.PanelesVR.TrainingLoop
             if (_disabledByMultiStepManager)
                 return;
 
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent evt)
@@ -146,7 +146,7 @@ namespace Scentra.PanelesVR.TrainingLoop
 
         private void PublishProcedureError(string objectId, string errorCode)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ProcedureError,
                 objectId,
                 false,
@@ -156,7 +156,7 @@ namespace Scentra.PanelesVR.TrainingLoop
 
         private static void Publish(string eventType, string stepId, bool correct, string errorCode)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 eventType,
                 "procedure",
                 correct,

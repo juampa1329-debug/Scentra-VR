@@ -32,11 +32,11 @@ namespace Scentra.PanelesVR.Electrical
 
         private static void Publish(string eventType, ElectricalCable cable, ElectricalSocket socket, bool correct, string errorCode, bool safetyCritical)
         {
-            var runtime = TrainingSessionRuntime.Instance;
-            if (runtime == null)
+            var eventBus = RuntimeServices.EventBus;
+            if (eventBus == null)
                 return;
 
-            runtime.EventBus.Publish(SimulationEventFactory.Create(
+            eventBus.Publish(SimulationEventFactory.Create(
                 eventType,
                 cable != null ? cable.CableId : "electrical_cable",
                 correct,

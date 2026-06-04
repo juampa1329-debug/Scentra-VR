@@ -36,12 +36,12 @@ namespace Scentra.PanelesVR.Scenario
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent evt)
@@ -84,7 +84,7 @@ namespace Scentra.PanelesVR.Scenario
                 return;
 
             _completed = true;
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.SessionCompleted,
                 "solar_installation_scenario",
                 true,
@@ -99,7 +99,7 @@ namespace Scentra.PanelesVR.Scenario
 
         private static void PublishProcedureError(string objectId, string errorCode)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ProcedureError,
                 objectId,
                 false,

@@ -1,0 +1,431 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-Juampa doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 44708)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa" at "2026-06-04T02:45:19.075113Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 44708, path: "C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.2+bdef8f5
+  Session Id:              5bc2209522944f7682120560d147d312
+  Correlation Id:          e951a4d1169c6f7bd37ffb1c7b91d48c
+  External correlation Id: 5372265952412129860
+  Machine Id:              JVS2zDeSGQthZRH2Py71moXOPOQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Juampa" (connect: 0.37s, validation: 0.04s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Juampa-notifications" at "2026-06-04T02:45:19.1361151Z"
+[Licensing::Module] Connected to LicensingClient (PId: 44708, launch time: 0.00, total connection time: 0.44s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Serial number assigned to: "4674107982531-UnityPersXXXX"
+[Licensing::Client] Successfully updated license, isAync: True, time: 0.02
+Built from '6000.1/staging' branch; Version is '6000.1.9f1 (ed7b183fd33d) revision 15563544'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'es' Physical Memory: 32508 MB
+[Licensing::Client] Successfully resolved entitlement details
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+Date: 2026-06-04T02:45:19Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Scentra VR
+-executeMethod
+Scentra.PanelesVR.EditorTools.TrainingLoop.FirstTrainingLoopSceneInstaller.InstallFirstPanelPlacementLoop
+-logFile
+C:\Scentra VR\unity-install-phase2-data-driven.log
+Successfully changed project path to: C:\Scentra VR
+C:/Scentra VR
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [44556]  Target information:
+
+Player connection [44556]  * "[IP] 192.168.0.4 [Port] 55504 [Flags] 2 [Guid] 2681490997 [EditorId] 2681490997 [Version] 1048832 [Id] WindowsEditor(7,JUAMPA-ASUS-ROG-STRIX) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [44556] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [44556] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-44488" after 0.2 seconds.
+Library Redirect Path: Library/
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 53 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.inputsystem@1.14.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.inputsystem@7fe8299111a7)
+    com.unity.xr.interaction.toolkit@3.1.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.interaction.toolkit@9c91a36336e4)
+    com.unity.xr.management@4.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.management@20be87dea580)
+    com.unity.xr.openxr@1.14.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf)
+    com.unity.xr.core-utils@2.5.2 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.core-utils@5b282bc7378d)
+    com.unity.xr.legacyinputhelpers@2.1.12 (location: C:\Scentra VR\Library\PackageCache\com.unity.xr.legacyinputhelpers@b7579e86f3b4)
+    com.unity.mathematics@1.3.2 (location: C:\Scentra VR\Library\PackageCache\com.unity.mathematics@8017b507cc74)
+    com.unity.searcher@4.9.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.searcher@1e17ce91558d)
+    com.unity.burst@1.8.23 (location: C:\Scentra VR\Library\PackageCache\com.unity.burst@6aff1dd08a0c)
+    com.unity.collections@2.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.collections@56bff8827a7e)
+    com.unity.nuget.mono-cecil@1.11.4 (location: C:\Scentra VR\Library\PackageCache\com.unity.nuget.mono-cecil@d6f9955a5d5f)
+    com.unity.test-framework.performance@3.1.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.test-framework.performance@92d1d09a72ed)
+  Built-in packages:
+    com.unity.render-pipelines.universal@17.1.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.universal@2b88762731f8)
+    com.unity.modules.ai@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.video)
+    com.unity.modules.vr@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.vr)
+    com.unity.modules.wind@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.hierarchycore)
+    com.unity.ugui@2.0.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.ugui@57cef44123c7)
+    com.unity.render-pipelines.core@17.1.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.core@90203779d2fe)
+    com.unity.shadergraph@17.1.0 (location: C:\Scentra VR\Library\PackageCache\com.unity.shadergraph@e5d3455aa133)
+    com.unity.render-pipelines.universal-config@17.0.3 (location: C:\Scentra VR\Library\PackageCache\com.unity.render-pipelines.universal-config@8dc1aab4af1d)
+    com.unity.rendering.light-transport@1.0.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.rendering.light-transport@e647573c7d2a)
+    com.unity.test-framework@1.5.1 (location: C:\Scentra VR\Library\PackageCache\com.unity.test-framework@7056e7f856e9)
+    com.unity.ext.nunit@2.0.5 (location: C:\Scentra VR\Library\PackageCache\com.unity.ext.nunit@031a54704bff)
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+[Subsystems] Looking for new subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] Novel subsystem found at Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Scentra VR/Assets
+[Subsystems] Discovering subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.75 seconds
+Refreshing native plugins compatible for Editor in 7.76 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.1.9f1 (ed7b183fd33d)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Scentra VR/Assets
+[Subsystems] Discovering subsystems at path C:\Scentra VR\Library\PackageCache\com.unity.xr.openxr@3903c1059bcf
+[Subsystems] No descriptors matched for  examples in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+[Subsystems] 1 'inputs' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] 1 'displays' descriptors matched in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json
+[Subsystems] No descriptors matched for  meshings in Library/PackageCache/com.unity.xr.openxr@3903c1059bcf/Runtime/UnitySubsystemsManifest.json.
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0xa780)
+    Vendor:   Intel
+    VRAM:     16254 MB
+    Driver:   31.0.101.3302
+[Licensing::Client] Successfully resolved entitlement details
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56488
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.1.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.014094 seconds.
+- Loaded All Assemblies, in  0.270 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 2326 ms
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.551 seconds
+Domain Reload Profiling: 2819ms
+	BeginReloadAssembly (85ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (106ms)
+		LoadAssemblies (84ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (103ms)
+			TypeCache.Refresh (102ms)
+				TypeCache.ScanAssembly (93ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (2551ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (2531ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2387ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (34ms)
+			ProcessInitializeOnLoadAttributes (72ms)
+			ProcessInitializeOnLoadMethodAttributes (35ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+Starting: C:\Program Files\Unity\Hub\Editor\6000.1.9f1\Editor\Data\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Scentra VR
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 0s195ms
+[663/853    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.18 seconds), 1 items updated, 853 evaluated
+AssetDatabase: script compilation time: 0.549808s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.542 seconds
+Refreshing native plugins compatible for Editor in 5.57 ms, found 6 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.989 seconds
+Domain Reload Profiling: 2528ms
+	BeginReloadAssembly (227ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (132ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (263ms)
+		LoadAssemblies (214ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (113ms)
+			TypeCache.Refresh (80ms)
+				TypeCache.ScanAssembly (72ms)
+			BuildScriptInfoCaches (22ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1990ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1861ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (29ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (1671ms)
+			ProcessInitializeOnLoadMethodAttributes (49ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Asset Pipeline Refresh (id=dc60850cef1b8264695168d56a8f6994): Total: 3.437 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2260 ms
+		Asset DB Callback time: managed=49 ms, native=0 ms
+		Scripting: domain reloads=1, domain reload time=542 ms, compile time=551 ms, other=33 ms
+		Project Asset Count: scripts=1228, non-scripts=1871
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeCustomDependenciesCallbacks: 0.001ms
+	InvokePackagesCallback: 1.580ms
+	ApplyChangesToAssetFolders: 0.352ms
+	Scan: 80.790ms
+	OnSourceAssetsModified: 0.001ms
+	CategorizeAssetsWithTransientArtifact: 16.752ms
+	ProcessAssetsWithTransientArtifactChanges: 47.136ms
+	CategorizeAssets: 27.898ms
+	ImportOutOfDateAssets: 2005.350ms (1453.206ms without children)
+		CompileScripts: 551.101ms
+		ReloadNativeAssets: 0.015ms
+		UnloadImportedAssets: 0.231ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.334ms
+		InitializingProgressBar: 0.000ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.000ms
+		OnDemandSchedulerStart: 0.463ms
+	PostProcessAllAssets: 49.650ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.000ms
+	UnloadStreamsBegin: 1.166ms
+	PersistCurrentRevisions: 0.084ms
+	UnloadStreamsEnd: 0.001ms
+	GenerateScriptTypeHashes: 3.268ms
+	Untracked: 1206.670ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 5.532ms
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-Instalacion de Paneles VR
+Unloading 133 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4623 unused Assets / (11.5 MB). Loaded Objects now: 5309.
+Memory consumption went from 199.7 MB to 188.2 MB.
+Total: 7.045800 ms (FindLiveObjects: 0.330900 ms CreateObjectMapping: 0.245100 ms MarkObjects: 3.878500 ms  DeleteObjects: 2.590200 ms)
+
+Opening scene 'Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity'
+	Deserialize:            128.102 ms
+	Integration:            1011.820 ms
+	Integration of assets:  0.179 ms
+	Thread Wait Time:       0.086 ms
+	Total Operation Time:   1140.188 ms
+Unloading 3 unused Assets / (Unknown). Loaded Objects now: 10419.
+Memory consumption went from 187.8 MB to 187.8 MB.
+Total: 6.279800 ms (FindLiveObjects: 0.399300 ms CreateObjectMapping: 0.158900 ms MarkObjects: 5.642000 ms  DeleteObjects: 0.078800 ms)
+
+Start importing Assets/_Project/ScriptableObjects/AssessmentProfiles/ASP_SolarInstallationIndustrial.asset using Guid(fb0ceacd74a847b469be51c85dcfdb07) (NativeFormatImporter) -> (artifact id: 'eb3d0cd38f12c78703f3976f95e24e06') in 0.0058373 seconds
+Refreshing native plugins compatible for Editor in 4.19 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=599ba8bf95bcc4f4ea7565711b1cac7c): Total: 0.228 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation using Guid(f2a6aa587560479498881b0b2665c97f) (DefaultImporter) -> (artifact id: 'ba1fb90c991ace91064c405d6745c371') in 0.0057292 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_01_VerifyPPE.asset using Guid(801a11282ee320e42bc1d31d1325a5b7) (NativeFormatImporter) -> (artifact id: '893635af741bd24a469de6ce10393622') in 0.0014921 seconds
+Refreshing native plugins compatible for Editor in 4.08 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=398d6a13f32de7848829f84dd023bdbd): Total: 0.037 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_02_VerifyStructure.asset using Guid(965c708e029ed9949b3688121320795b) (NativeFormatImporter) -> (artifact id: '095bd639829e6a67ec75f3a25007ca24') in 0.0011929 seconds
+Refreshing native plugins compatible for Editor in 4.03 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=20a2776549ada77469270f8e3c2688b1): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_03_InstallSupport.asset using Guid(381f0af90db7f684a994b6306d3f2954) (NativeFormatImporter) -> (artifact id: '179735807aecd3d4d1bb8c3ae494ce94') in 0.0014677 seconds
+Refreshing native plugins compatible for Editor in 4.02 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=8f7a700fef5e2ad45b3761c7df120a6e): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_04_FixSupport.asset using Guid(6894c759bd57565428f4d1f80535f5c6) (NativeFormatImporter) -> (artifact id: '6299673c81fb293ad0c252282091b06c') in 0.0013383 seconds
+Refreshing native plugins compatible for Editor in 4.01 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ce339b030a1b87d4a95d9926729927c2): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_05_InstallPanel.asset using Guid(af6e5bb0d8a234c408f6990d32d825f3) (NativeFormatImporter) -> (artifact id: 'd124d417903242d5151c2aeae45d9c2d') in 0.0014219 seconds
+Refreshing native plugins compatible for Editor in 4.05 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=bebb527355430f24382c86f6732f918a): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_06_ConnectPositive.asset using Guid(bfc67fc956098164c83f5b292fe76da4) (NativeFormatImporter) -> (artifact id: '0091972717ca9265fa7c896b6e805b9d') in 0.0011601 seconds
+Refreshing native plugins compatible for Editor in 4.00 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=ecce32e926f35e9498649faeaecb0137): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_07_ConnectNegative.asset using Guid(bfb7a48411961894d95e351acee944f7) (NativeFormatImporter) -> (artifact id: '7ce62d3d4e034fe527e8fda07ede889f') in 0.0014392 seconds
+Refreshing native plugins compatible for Editor in 4.25 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=fbe1dc20dc1ebe6468f55d274c793a3b): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_08_ValidatePolarity.asset using Guid(760bd2cd3b070fe4899423b7dcfa676b) (NativeFormatImporter) -> (artifact id: '9df8bb093518b9b3eeded50e5601d74b') in 0.0012064 seconds
+Refreshing native plugins compatible for Editor in 4.01 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=60dc220153b871a478c28534f7bb9721): Total: 0.026 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_09_VerifyConnections.asset using Guid(8e9f07f19b9d7774cb5592e4c8e8d1e6) (NativeFormatImporter) -> (artifact id: 'cd6633c887fb2c80031899cbaef89137') in 0.0015177 seconds
+Refreshing native plugins compatible for Editor in 4.23 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=66bfe1bfe979deb489bbeeba40bcdd60): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_10_ActivateSystem.asset using Guid(c93ccf568c49c5448aae94ae697e6e48) (NativeFormatImporter) -> (artifact id: 'bf86ad77b97811dd2c76c8eea92b880f') in 0.0013944 seconds
+Refreshing native plugins compatible for Editor in 4.16 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=aeddc3fbf1003a64283cc5a77739e512): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/PRC_SolarInstallationIndustrial.asset using Guid(a3e5a98c5d1f07b4fa0e49e13f1a33be) (NativeFormatImporter) -> (artifact id: 'b3368d4ecea44c805067661d3eebd591') in 0.0014721 seconds
+Refreshing native plugins compatible for Editor in 4.12 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=c9acbb7476be924469064015edd0e366): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_01_VerifyPPE.asset using Guid(801a11282ee320e42bc1d31d1325a5b7) (NativeFormatImporter) -> (artifact id: 'f893dd547a0794197e051199b1aa719c') in 0.0014795 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/PRC_SolarInstallationIndustrial.asset using Guid(a3e5a98c5d1f07b4fa0e49e13f1a33be) (NativeFormatImporter) -> (artifact id: '62092a3a5c12b69e7f91757c73bc40e7') in 0.0010761 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_08_ValidatePolarity.asset using Guid(760bd2cd3b070fe4899423b7dcfa676b) (NativeFormatImporter) -> (artifact id: '99649509519ece126dc24a7d8805f2a7') in 0.0010738 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_02_VerifyStructure.asset using Guid(965c708e029ed9949b3688121320795b) (NativeFormatImporter) -> (artifact id: '0a1d2dfab9bc6031fcaab80638bebe31') in 0.0012095 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_03_InstallSupport.asset using Guid(381f0af90db7f684a994b6306d3f2954) (NativeFormatImporter) -> (artifact id: 'a9b047e454018f423a560f51e59184a7') in 0.000994 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_04_FixSupport.asset using Guid(6894c759bd57565428f4d1f80535f5c6) (NativeFormatImporter) -> (artifact id: '97b250eac96c9e8737eae741e7811dbc') in 0.0009539 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_10_ActivateSystem.asset using Guid(c93ccf568c49c5448aae94ae697e6e48) (NativeFormatImporter) -> (artifact id: '05b3cd582399a0492e71757aad42afea') in 0.0009816 seconds
+Start importing Assets/_Project/ScriptableObjects/AssessmentProfiles/ASP_SolarInstallationIndustrial.asset using Guid(fb0ceacd74a847b469be51c85dcfdb07) (NativeFormatImporter) -> (artifact id: '4b3cd337996c9257dca36c200320e8f0') in 0.0009185 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_09_VerifyConnections.asset using Guid(8e9f07f19b9d7774cb5592e4c8e8d1e6) (NativeFormatImporter) -> (artifact id: 'f77cbd448fa52561cac879fb525a6968') in 0.0009222 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_05_InstallPanel.asset using Guid(af6e5bb0d8a234c408f6990d32d825f3) (NativeFormatImporter) -> (artifact id: '73bb53c46ee19f427ecf4d06f26b8266') in 0.0010548 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_06_ConnectPositive.asset using Guid(bfc67fc956098164c83f5b292fe76da4) (NativeFormatImporter) -> (artifact id: '3e250849b4ea00ad243c031f64ff3701') in 0.0012005 seconds
+Start importing Assets/_Project/ScriptableObjects/ProcedureDefinitions/SolarInstallation/STEP_07_ConnectNegative.asset using Guid(bfb7a48411961894d95e351acee944f7) (NativeFormatImporter) -> (artifact id: 'a2e71625ed30d309149570a1ccb3dc55') in 0.0009715 seconds
+Refreshing native plugins compatible for Editor in 4.17 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=19b91251a78730e48b26d8cc74dc0630): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Start importing Assets/_Project/Scenes/Training/SCN_InstalacionPanelesVR_MVP.unity using Guid(2fd985cffd7f4c2a8fb33c03c85ee128) (DefaultImporter) -> (artifact id: '96117f1a863e66a06d2eda34e5d4d250') in 0.0044606 seconds
+Refreshing native plugins compatible for Editor in 4.16 ms, found 6 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=14bb550a55997904c873bb773812eb5e): Total: 0.029 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8773094608dc52648a22bc00f812f18b): Total: 0.007 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+Installed first procedural panel placement training loop.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Scentra.PanelesVR.EditorTools.TrainingLoop.FirstTrainingLoopSceneInstaller:InstallFirstPanelPlacementLoop () (at Assets/_Project/Scripts/Editor/TrainingLoop/FirstTrainingLoopSceneInstaller.cs:93)
+
+(Filename: Assets/_Project/Scripts/Editor/TrainingLoop/FirstTrainingLoopSceneInstaller.cs Line: 93)
+
+Batchmode quit successfully invoked - shutting down!
+Killing ADB server in 0,1720851 seconds.
+[Physics::Module] Cleanup current backned.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Juampa-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Juampa channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

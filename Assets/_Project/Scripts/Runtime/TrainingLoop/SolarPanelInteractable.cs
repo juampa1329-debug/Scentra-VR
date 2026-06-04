@@ -93,7 +93,7 @@ namespace Scentra.PanelesVR.TrainingLoop
 
         private void Publish(string eventType, bool correct, string errorCode, Dictionary<string, string> metadata)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 eventType,
                 TrainingObject.ObjectId,
                 correct,

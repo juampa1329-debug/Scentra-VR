@@ -26,7 +26,7 @@ namespace Scentra.PanelesVR.Feedback
                 return;
 
             _lastHintTime = Time.unscaledTime;
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.HintRequested,
                 "hint_system",
                 true,

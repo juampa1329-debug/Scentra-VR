@@ -27,12 +27,12 @@ namespace Scentra.PanelesVR.Tools
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void ConfigureSceneTools()
@@ -83,7 +83,7 @@ namespace Scentra.PanelesVR.Tools
         private void PublishToolScore(ISimulationEvent source)
         {
             _publishingScore = true;
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ScoreUpdated,
                 "tool_usage",
                 true,

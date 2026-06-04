@@ -24,7 +24,7 @@ namespace Scentra.PanelesVR.Feedback
 
         public void EmitSafetyViolation(string objectId, string errorCode)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.SafetyViolation,
                 objectId,
                 false,

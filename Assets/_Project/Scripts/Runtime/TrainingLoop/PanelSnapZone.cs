@@ -20,9 +20,9 @@ namespace Scentra.PanelesVR.TrainingLoop
         private void Awake()
         {
             _snapPoint = GetComponent<SnapPoint>();
-            _validator = FindFirstObjectByType<PanelPlacementValidator>();
-            _progressTracker = FindFirstObjectByType<ProcedureProgressTracker>();
-            _multiStepProcedure = FindFirstObjectByType<MultiStepProcedureManager>();
+            _validator = RuntimeServices.Resolve<PanelPlacementValidator>();
+            _progressTracker = RuntimeServices.Resolve<ProcedureProgressTracker>();
+            _multiStepProcedure = RuntimeServices.Resolve<MultiStepProcedureManager>();
 
             var trigger = GetComponent<SphereCollider>();
             trigger.isTrigger = true;
@@ -54,20 +54,43 @@ namespace Scentra.PanelesVR.TrainingLoop
                 : new PlacementEvent { PanelObjectId = trainingObject != null ? trainingObject.ObjectId : string.Empty, SnapZoneId = _snapPoint.SnapPointId, Correct = sequenceValid, SequenceValid = sequenceValid };
 
             if (placement.Correct && snapPanelWhenValid && trainingObject != null)
+            {
                 trainingObject.transform.SetPositionAndRotation(_snapPoint.transform.position, _snapPoint.transform.rotation);
+                LockInstalledPanel(trainingObject);
+            }
 
             PublishPlacement(placement);
             return placement;
         }
 
+        private static void LockInstalledPanel(TrainingObject trainingObject)
+        {
+            if (trainingObject == null || !trainingObject.TryGetComponent<Rigidbody>(out var body))
+                return;
+
+            body.linearVelocity = Vector3.zero;
+            body.angularVelocity = Vector3.zero;
+            body.useGravity = false;
+            body.isKinematic = true;
+
+            if (trainingObject.TryGetComponent<UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable>(out var grabInteractable))
+                grabInteractable.enabled = false;
+
+            if (trainingObject.TryGetComponent<XRGrabEventBridge>(out var eventBridge))
+                eventBridge.enabled = false;
+
+            if (trainingObject.TryGetComponent<QuestReadyGrabInteractable>(out var questGrab))
+                questGrab.enabled = false;
+        }
+
         private static void PublishPlacement(PlacementEvent placement)
         {
-            var runtime = TrainingSessionRuntime.Instance;
-            if (runtime == null)
+            var eventBus = RuntimeServices.EventBus;
+            if (eventBus == null)
                 return;
 
             var eventType = placement.Correct ? SimulationEventTypes.PanelInstalled : SimulationEventTypes.PanelMisaligned;
-            runtime.EventBus.Publish(SimulationEventFactory.Create(
+            eventBus.Publish(SimulationEventFactory.Create(
                 eventType,
                 placement.PanelObjectId,
                 placement.Correct,

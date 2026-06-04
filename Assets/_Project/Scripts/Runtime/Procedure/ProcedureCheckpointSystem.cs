@@ -20,7 +20,7 @@ namespace Scentra.PanelesVR.Procedure
 
         private void Awake()
         {
-            _procedureManager = FindFirstObjectByType<MultiStepProcedureManager>();
+            _procedureManager = RuntimeServices.Resolve<MultiStepProcedureManager>();
             var trigger = GetComponent<Collider>();
             trigger.isTrigger = true;
         }
@@ -46,7 +46,7 @@ namespace Scentra.PanelesVR.Procedure
                 return;
             }
 
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 ResolveEventType(stepId),
                 checkpointId,
                 true,

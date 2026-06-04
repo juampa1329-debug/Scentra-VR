@@ -17,12 +17,12 @@ namespace Scentra.PanelesVR.Procedure
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent evt)

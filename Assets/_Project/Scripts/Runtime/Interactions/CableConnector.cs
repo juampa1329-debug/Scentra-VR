@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 namespace Scentra.PanelesVR.Interactions
 {
@@ -29,6 +30,12 @@ namespace Scentra.PanelesVR.Interactions
             {
                 body.linearVelocity = Vector3.zero;
                 body.angularVelocity = Vector3.zero;
+                if (lockTransform)
+                {
+                    body.isKinematic = true;
+                    body.useGravity = false;
+                    SetGrabEnabled(false);
+                }
             }
         }
 
@@ -36,6 +43,25 @@ namespace Scentra.PanelesVR.Interactions
         {
             IsConnected = false;
             ConnectedSocketId = string.Empty;
+
+            if (TryGetComponent<Rigidbody>(out var body))
+            {
+                body.isKinematic = false;
+                body.useGravity = true;
+                SetGrabEnabled(true);
+            }
+        }
+
+        private void SetGrabEnabled(bool enabled)
+        {
+            if (TryGetComponent<XRGrabInteractable>(out var grabInteractable))
+                grabInteractable.enabled = enabled;
+
+            if (TryGetComponent<XRGrabEventBridge>(out var eventBridge))
+                eventBridge.enabled = enabled;
+
+            if (TryGetComponent<QuestReadyGrabInteractable>(out var questGrab))
+                questGrab.enabled = enabled;
         }
     }
 }

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using Scentra.PanelesVR.Assessment;
 using Scentra.PanelesVR.Core;
 using Scentra.PanelesVR.Events;
 using UnityEngine;
@@ -9,11 +10,14 @@ namespace Scentra.PanelesVR.Procedure
     {
         [SerializeField] private bool publishSessionCompletedOnFinalStep = true;
         [SerializeField] private string procedureId = "solar_installation_full";
+        [SerializeField] private ProcedureDefinition procedureDefinition;
 
         private StepProgressTracker _progress;
         private ProcedureSequenceValidator _sequenceValidator;
         private SafetyProcedureValidator _safetyValidator;
 
+        public ProcedureDefinition Definition => procedureDefinition;
+        public AssessmentProfile AssessmentProfile => procedureDefinition != null ? procedureDefinition.AssessmentProfile : null;
         public StepProgressTracker Progress => _progress;
         public string CurrentStepId => _progress?.CurrentStep?.StepId ?? string.Empty;
         public string CurrentStepName => _progress?.CurrentStep?.DisplayName ?? "Procedimiento completado";
@@ -21,20 +25,24 @@ namespace Scentra.PanelesVR.Procedure
 
         private void Awake()
         {
-            _progress = new StepProgressTracker(CreateDefaultSteps());
+            if (procedureDefinition != null && !string.IsNullOrWhiteSpace(procedureDefinition.ProcedureId))
+                procedureId = procedureDefinition.ProcedureId;
+
+            _progress = new StepProgressTracker(CreateRuntimeSteps());
             _sequenceValidator = new ProcedureSequenceValidator(_progress);
             _safetyValidator = new SafetyProcedureValidator(_progress);
+            ServiceRegistry.Register(this);
         }
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
             PublishStepStarted(_progress.CurrentStep);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         public bool CanPerformStep(string stepId)
@@ -48,7 +56,7 @@ namespace Scentra.PanelesVR.Procedure
             if (step == null)
                 return;
 
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 step.ExpectedEventType,
                 string.IsNullOrWhiteSpace(objectId) ? step.StepId : objectId,
                 true,
@@ -92,9 +100,9 @@ namespace Scentra.PanelesVR.Procedure
                 return;
 
             step.Completed = true;
-            step.CompletedAt = TrainingSessionRuntime.Instance?.Clock?.ElapsedSeconds ?? Time.time;
+            step.CompletedAt = RuntimeServices.Clock?.ElapsedSeconds ?? Time.time;
 
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ProcedureStepCompleted,
                 "procedure",
                 true,
@@ -116,8 +124,8 @@ namespace Scentra.PanelesVR.Procedure
             if (step == null)
                 return;
 
-            step.StartedAt = TrainingSessionRuntime.Instance?.Clock?.ElapsedSeconds ?? Time.time;
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            step.StartedAt = RuntimeServices.Clock?.ElapsedSeconds ?? Time.time;
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ProcedureStepStarted,
                 "procedure",
                 true,
@@ -127,7 +135,7 @@ namespace Scentra.PanelesVR.Procedure
 
         private void PublishProcedureError(ISimulationEvent source, ProcedureValidationResult result)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.ProcedureError,
                 source.ObjectId,
                 false,
@@ -145,7 +153,7 @@ namespace Scentra.PanelesVR.Procedure
 
         private void PublishSessionCompleted()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.SessionCompleted,
                 procedureId,
                 true,
@@ -157,6 +165,12 @@ namespace Scentra.PanelesVR.Procedure
                     { "total_steps", _progress.TotalCount.ToString() },
                     { "progress", "1.00" }
                 }));
+        }
+
+        private List<ProcedureStepRuntime> CreateRuntimeSteps()
+        {
+            var configured = procedureDefinition != null ? procedureDefinition.CreateRuntimeSteps() : null;
+            return configured != null && configured.Count > 0 ? configured : CreateDefaultSteps();
         }
 
         private Dictionary<string, string> BuildMetadata(ProcedureStepRuntime step)

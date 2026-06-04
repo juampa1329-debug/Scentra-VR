@@ -3,6 +3,7 @@ using Scentra.PanelesVR.Analytics;
 using Scentra.PanelesVR.Core;
 using Scentra.PanelesVR.Data;
 using Scentra.PanelesVR.Events;
+using Scentra.PanelesVR.Procedure;
 using Scentra.PanelesVR.Reports;
 using UnityEngine;
 
@@ -26,14 +27,12 @@ namespace Scentra.PanelesVR.Assessment
 
         private void OnEnable()
         {
-            if (TrainingSessionRuntime.Instance != null)
-                TrainingSessionRuntime.Instance.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            if (TrainingSessionRuntime.Instance != null)
-                TrainingSessionRuntime.Instance.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         public AssessmentResult FinalizeEvaluation()
@@ -98,7 +97,7 @@ namespace Scentra.PanelesVR.Assessment
 
         private void PublishFinalized(AssessmentResult result)
         {
-            TrainingSessionRuntime.Instance?.EventBus.Publish(SimulationEventFactory.Create(
+            RuntimeServices.Publish(SimulationEventFactory.Create(
                 SimulationEventTypes.EvaluationFinalized,
                 "evaluation",
                 result.Passed,
@@ -125,6 +124,10 @@ namespace Scentra.PanelesVR.Assessment
 
         private void EnsureProfile()
         {
+            if (profile != null)
+                return;
+
+            profile = RuntimeServices.Resolve<MultiStepProcedureManager>()?.AssessmentProfile;
             if (profile != null)
                 return;
 

@@ -21,7 +21,17 @@ namespace Scentra.PanelesVR.Core
             Instance = this;
             EventBus = new SimulationEventBus();
             Clock = GetComponent<SimulationClock>();
+            ServiceRegistry.Register(this);
+            ServiceRegistry.Register<ISimulationEventBus>(EventBus);
+            if (Clock != null)
+                ServiceRegistry.Register(Clock);
             EventBus.Subscribe(SimulationEventTypes.Any, LogEvent);
+        }
+
+        private void OnDestroy()
+        {
+            if (Instance == this)
+                Instance = null;
         }
 
         private static void LogEvent(ISimulationEvent evt)

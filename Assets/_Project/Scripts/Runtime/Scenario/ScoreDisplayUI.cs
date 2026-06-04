@@ -9,7 +9,9 @@ namespace Scentra.PanelesVR.Scenario
     {
         [SerializeField] private Text scoreText;
         [SerializeField] private Canvas canvas;
-        [SerializeField] private Vector3 localOffset = new(0.75f, 1.55f, 1.15f);
+        [SerializeField] private Vector3 localOffset = new(-1.65f, 1.35f, 1.05f);
+        [SerializeField] private bool showDetailedMetricsDuringTraining;
+        [SerializeField] private bool showScoreDuringTraining;
 
         private float _finalScore = 100f;
         private float _safetyScore = 100f;
@@ -35,12 +37,12 @@ namespace Scentra.PanelesVR.Scenario
 
         private void OnEnable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Subscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnDisable()
         {
-            TrainingSessionRuntime.Instance?.EventBus.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
+            RuntimeServices.Unsubscribe(SimulationEventTypes.Any, OnSimulationEvent);
         }
 
         private void OnSimulationEvent(ISimulationEvent evt)
@@ -70,13 +72,26 @@ namespace Scentra.PanelesVR.Scenario
                 return;
 
             var progress = CalculateProgress();
+            if (_status == "Finalizado" || showDetailedMetricsDuringTraining)
+            {
+                scoreText.text =
+                    $"Evaluacion: {_finalScore:0.0}/100  Nota: {_grade}\n" +
+                    $"Seguridad {_safetyScore:0} | Procedimiento {_procedureScore:0} | Precision {_precisionScore:0} | Tiempo {_timeScore:0}\n" +
+                    $"Paso: {_currentStep}\n" +
+                    $"Progreso: {progress:0}%  Errores: {_errorCount}\n" +
+                    $"Feedback: {_lastError}\n" +
+                    $"Guia: {_hint}\n" +
+                    $"Estado: {_status}";
+                return;
+            }
+
+            var scoreLine = showScoreDuringTraining ? $"Score actual: {_finalScore:0.0}/100\n" : string.Empty;
             scoreText.text =
-                $"Score: {_finalScore:0.0}/100  Grade: {_grade}\n" +
-                $"Safety {_safetyScore:0} | Proc {_procedureScore:0} | Prec {_precisionScore:0} | Time {_timeScore:0}\n" +
-                $"Paso: {_currentStep}\n" +
-                $"Progreso: {progress:0}%  Errores: {_errorCount}\n" +
+                $"{scoreLine}" +
+                $"Paso actual: {_currentStep}\n" +
+                $"Progreso: {progress:0}%\n" +
                 $"Feedback: {_lastError}\n" +
-                $"Hint: {_hint}\n" +
+                $"Guia: {_hint}\n" +
                 $"Estado: {_status}";
         }
 
@@ -212,14 +227,14 @@ namespace Scentra.PanelesVR.Scenario
             canvas.renderMode = RenderMode.WorldSpace;
 
             var rect = canvas.GetComponent<RectTransform>();
-            rect.sizeDelta = new Vector2(620f, 260f);
+            rect.sizeDelta = new Vector2(560f, 210f);
 
             var textObject = new GameObject("TXT_Score");
             textObject.transform.SetParent(canvasObject.transform, false);
             scoreText = textObject.AddComponent<Text>();
             scoreText.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
             scoreText.alignment = TextAnchor.MiddleLeft;
-            scoreText.fontSize = 24;
+            scoreText.fontSize = 22;
             scoreText.color = new Color(0.9f, 0.95f, 1f, 1f);
             scoreText.horizontalOverflow = HorizontalWrapMode.Wrap;
             scoreText.verticalOverflow = VerticalWrapMode.Truncate;

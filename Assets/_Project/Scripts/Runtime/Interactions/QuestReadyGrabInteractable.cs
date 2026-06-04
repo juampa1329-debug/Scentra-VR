@@ -29,8 +29,9 @@ namespace Scentra.PanelesVR.Interactions
             body.useGravity = true;
             body.interpolation = RigidbodyInterpolation.Interpolate;
             body.collisionDetectionMode = useContinuousCollision
-                ? CollisionDetectionMode.ContinuousDynamic
+                ? CollisionDetectionMode.ContinuousSpeculative
                 : CollisionDetectionMode.Discrete;
+            body.maxAngularVelocity = 6f;
 
             var grab = GetComponent<XRGrabInteractable>();
             grab.throwOnDetach = true;

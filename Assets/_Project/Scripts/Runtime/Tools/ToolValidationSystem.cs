@@ -1,3 +1,4 @@
+using Scentra.PanelesVR.Core;
 using Scentra.PanelesVR.Events;
 using Scentra.PanelesVR.Procedure;
 using UnityEngine;
@@ -10,7 +11,7 @@ namespace Scentra.PanelesVR.Tools
 
         private void Awake()
         {
-            _procedureManager = FindFirstObjectByType<MultiStepProcedureManager>();
+            _procedureManager = RuntimeServices.Resolve<MultiStepProcedureManager>();
         }
 
         public ToolUseResult Validate(ToolInteractionSystem tool, ToolTargetZone target)

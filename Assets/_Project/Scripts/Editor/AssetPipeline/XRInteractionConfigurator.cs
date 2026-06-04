@@ -17,16 +17,35 @@ namespace Scentra.PanelesVR.EditorTools.AssetPipeline
             ConfigureTrainingObject(root, assetId, category);
             ConfigureRigidbody(root, category);
 
+            if (IsGrabbable(category))
+                ConfigureGrabInteraction(root, category);
+
+            ConfigureCableRuntimeComponents(root, assetId, category);
+        }
+
+        private static bool IsGrabbable(QuestAssetCategory category)
+        {
+            return category == QuestAssetCategory.SolarPanel ||
+                   category == QuestAssetCategory.Cable ||
+                   category == QuestAssetCategory.GrabbableTool;
+        }
+
+        private static void ConfigureGrabInteraction(GameObject root, QuestAssetCategory category)
+        {
             if (root.GetComponent<XRGrabInteractable>() == null)
                 root.AddComponent<XRGrabInteractable>();
 
-            if (root.GetComponent<QuestReadyGrabInteractable>() == null)
-                root.AddComponent<QuestReadyGrabInteractable>();
+            var questGrab = root.GetComponent<QuestReadyGrabInteractable>();
+            if (questGrab == null)
+                questGrab = root.AddComponent<QuestReadyGrabInteractable>();
+
+            var serialized = new SerializedObject(questGrab);
+            serialized.FindProperty("mass").floatValue = category == QuestAssetCategory.SolarPanel ? 8f : 1f;
+            serialized.FindProperty("useContinuousCollision").boolValue = category == QuestAssetCategory.SolarPanel || category == QuestAssetCategory.Cable;
+            serialized.ApplyModifiedPropertiesWithoutUndo();
 
             if (root.GetComponent<XRGrabEventBridge>() == null)
                 root.AddComponent<XRGrabEventBridge>();
-
-            ConfigureCableRuntimeComponents(root, assetId, category);
         }
 
         private static void ConfigureTrainingObject(GameObject root, string assetId, QuestAssetCategory category)
@@ -47,11 +66,12 @@ namespace Scentra.PanelesVR.EditorTools.AssetPipeline
             if (body == null)
                 body = root.AddComponent<Rigidbody>();
 
+            var grabbable = IsGrabbable(category);
             body.mass = category == QuestAssetCategory.SolarPanel ? 8f : 1f;
-            body.useGravity = true;
-            body.isKinematic = false;
+            body.useGravity = grabbable;
+            body.isKinematic = !grabbable;
             body.interpolation = RigidbodyInterpolation.Interpolate;
-            body.collisionDetectionMode = CollisionDetectionMode.Discrete;
+            body.collisionDetectionMode = grabbable ? CollisionDetectionMode.ContinuousSpeculative : CollisionDetectionMode.Discrete;
             body.maxAngularVelocity = 6f;
         }
 
